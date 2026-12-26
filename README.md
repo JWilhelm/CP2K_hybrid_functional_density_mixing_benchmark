@@ -25,7 +25,7 @@ HSE06 with RI-RS Hartree-Fock exchange, `METHOD BROYDEN_MIXING`, `ALPHA 0.2`, `B
 
 FeO starts from the atomic guess. The two runs approach different SCF solutions, and neither reaches the threshold.
 
-A larger Cu(II) complex (42 atoms, cell of 30 Å, structure not included here) was also calculated. With an 11-electron pseudopotential and `BETA 0.5`, it does not converge in 100 steps with either version; with `BETA 0.1`, the current CP2K master does not converge in 150 steps and the pull request converges in 58. With a 19-electron pseudopotential, the current CP2K master does not converge with either value; the pull request reaches 4e-6 after 100 steps with `BETA 0.5` and converges in 39 steps with `BETA 0.1`. The strong damping of long-wavelength changes with `BETA 0.5` slows down the end of the SCF in such a large cell.
+A larger Cu(II) complex (42 atoms, cell of 30 Å, structure not included here) was also calculated. With an 11-electron pseudopotential and `BETA 0.5`, it does not converge in 100 steps with either version; with `BETA 0.1`, the current CP2K master does not converge in 150 steps and the pull request converges in 59. With a 19-electron pseudopotential, the current CP2K master does not converge with either value; the pull request reaches 4e-6 after 100 steps with `BETA 0.5` and converges in 37 steps with `BETA 0.1`. The strong damping of long-wavelength changes with `BETA 0.5` slows down the end of the SCF in such a large cell.
 
 The copper sites are cut from the crystal structures 4AZU (azurin), 1X9R (stellacyanin) and 4NER (multicopper oxidase): the copper atom and its four ligands, saturated with hydrogen atoms.
 
