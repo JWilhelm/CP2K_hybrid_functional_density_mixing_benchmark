@@ -18,26 +18,26 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-26 17:17:33.510
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-26 22:25:50.557
  ***** ** ***  *** **   PROGRAM STARTED ON                                <node>
  **    ****   ******    PROGRAM STARTED BY                              <user>
- ***** **    ** ** **   PROGRAM PROCESS ID                               3214556
+ ***** **    ** ** **   PROGRAM PROCESS ID                               2081808
   **** **  *******  **  PROGRAM STARTED IN <path>
-                                           /80_broyden_copper_q19/final/c6/azuri
+                                           /80_broyden_copper_q19/final/c8/azuri
                                            n_four_ligands
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
- CP2K| source code revision number:                                   2688309a6d
+ CP2K| source code revision number:                                   f2ad9d0523
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-26 17:16:05
+ CP2K| Program compiled at                                   2026-12-26 21:43:50
  CP2K| Program compiled on                                                <node>
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
- CP2K| Program compiled in                              <path>
+ CP2K| Program compiled in                                <path>
  CP2K| Program executable     <path>
- CP2K|                        opper_q19/runtime_c6/cp2k.psmp
+ CP2K|                        opper_q19/runtime_d3/cp2k.psmp
  CP2K| Data directory path    <path>
  CP2K|                        ment_branch/source/data
  CP2K| Input file name                                                   run.inp
@@ -70,13 +70,13 @@
 
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
- MEMORY| MemTotal            791062892     791062892     791062892     791062892
- MEMORY| MemFree             737418532     737418532     737418532     737418532
- MEMORY| Buffers                    68            68            68            68
- MEMORY| Cached               18196076      18196076      18196076      18196076
- MEMORY| Slab                  2468116       2468116       2468116       2468116
- MEMORY| SReclaimable           955532        955532        955532        955532
- MEMORY| MemLikelyFree       747967796     747967796     747967796     747967796
+ MEMORY| MemTotal            791030300     791030300     791030300     791030300
+ MEMORY| MemFree             740378920     740378920     740391208     740388136
+ MEMORY| Buffers                  1020          1020          1020          1020
+ MEMORY| Cached               15771396      15771396      15771396      15771396
+ MEMORY| Slab                  2384696       2384696       2384696       2384696
+ MEMORY| SReclaimable           896088        896088        896088        896088
+ MEMORY| MemLikelyFree       748406424     748406424     748418712     748415640
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -1772,7 +1772,7 @@
  AUTO_RI| RI basis from the natural orbitals of the density matrix
  
  AUTO_RI| Number of automatic RI functions for χ, ε, W:                     2489
- AUTO_RI| Total RI basis optimization time:                                2.6 s
+ AUTO_RI| Total RI basis optimization time:                                2.4 s
  RI-RS basis radii (Å):
      Kind  Elem     r_AO (Å)     r_RI (Å)
         1    Cu       10.0877        7.1331
@@ -1805,7 +1805,7 @@
  
  Total grid points used for RI-RS:                                          5796
  
- RI-RS grid optimization completed,                      Execution time   15.8 s
+ RI-RS grid optimization completed,                      Execution time   13.2 s
  
  RI-RS grid row-blocks of ϕ_μ(r_l)                                           212
  RI-RS grid points per block (max)                                            32
@@ -1824,129 +1824,129 @@
  Z_lP fit on all grid points: number of grid points                         5795
  Z_lP fit on all grid points: D_ll' (distributed)                        0.27 GB
 
- Computed Z_lP (all MPI ranks) for all atoms,            Execution time   12.3 s
+ Computed Z_lP (all MPI ranks) for all atoms,            Execution time   11.0 s
 
- Built RI-RS representation,                             Execution time   28.6 s
+ Built RI-RS representation,                             Execution time   24.7 s
  RI-RS HFX: radius of the truncated Coulomb RI metric (Å)                  3.000
  RI-RS HFX: RI-RS grid points                                               5796
  RI-RS HFX: RI basis functions                                              2489
  RI-RS HFX: grid panels                                                        1
- RI-RS HFX: set-up of the geometry,                      Execution time   32.0 s
+ RI-RS HFX: set-up of the geometry,                      Execution time   27.9 s
  
  RI-RS HFX: first exchange build,                        Execution time    0.6 s
  RI-RS HFX: panels Z_p Ṽ Zᵀ kept for the SCF                          0 of     1
  RI-RS HFX: memory of the kept panels per MPI process (GB)                 0.000
-     1 NoMix/Diag. 0.20E+00   39.5     0.63734882      -182.6341865064 -1.83E+02
+     1 NoMix/Diag. 0.20E+00   35.6     0.63734882      -182.6341865064 -1.83E+02
   Decoupling Energy:                                               0.0279359574
-     2 Broy./Diag. 0.20E+00   12.4     0.53611950      -182.0344065757  6.00E-01
+     2 Broy./Diag. 0.20E+00   11.7     0.53611950      -182.0344065757  6.00E-01
   Decoupling Energy:                                               0.0273935227
-     3 Broy./Diag. 0.20E+00   12.9     0.47088180      -181.1074528139  9.27E-01
+     3 Broy./Diag. 0.20E+00   12.2     0.47088180      -181.1074528139  9.27E-01
   Decoupling Energy:                                               0.0273440655
-     4 Broy./Diag. 0.20E+00   12.9     0.20183044      -181.6119439831 -5.04E-01
+     4 Broy./Diag. 0.20E+00   12.5     0.20183044      -181.6119439831 -5.04E-01
   Decoupling Energy:                                               0.0271939453
-     5 Broy./Diag. 0.20E+00   13.1     0.08859107      -182.1531689596 -5.41E-01
+     5 Broy./Diag. 0.20E+00   12.5     0.08859107      -182.1531689596 -5.41E-01
   Decoupling Energy:                                               0.0271129601
-     6 Broy./Diag. 0.20E+00   13.2     0.04559128      -182.7669023414 -6.14E-01
+     6 Broy./Diag. 0.20E+00   12.4     0.04559128      -182.7669023414 -6.14E-01
   Decoupling Energy:                                               0.0270757571
-     7 Broy./Diag. 0.20E+00   13.2     0.03756956      -183.0107903751 -2.44E-01
+     7 Broy./Diag. 0.20E+00   12.3     0.03756956      -183.0107903751 -2.44E-01
   Decoupling Energy:                                               0.0270275714
-     8 Broy./Diag. 0.20E+00   13.3     0.02473818      -183.1476709165 -1.37E-01
+     8 Broy./Diag. 0.20E+00   12.4     0.02473818      -183.1476709165 -1.37E-01
   Decoupling Energy:                                               0.0269814186
-     9 Broy./Diag. 0.20E+00   13.2     0.02781336      -183.2494588321 -1.02E-01
+     9 Broy./Diag. 0.20E+00   12.5     0.02781336      -183.2494588321 -1.02E-01
   Decoupling Energy:                                               0.0269674571
-    10 Broy./Diag. 0.20E+00   13.3     0.02440503      -183.2569128065 -7.45E-03
+    10 Broy./Diag. 0.20E+00   12.4     0.02440503      -183.2569128065 -7.45E-03
   Decoupling Energy:                                               0.0269246177
-    11 Broy./Diag. 0.20E+00   13.3     0.01231330      -183.3330569920 -7.61E-02
+    11 Broy./Diag. 0.20E+00   12.4     0.01231330      -183.3330569920 -7.61E-02
   Decoupling Energy:                                               0.0269204632
-    12 Broy./Diag. 0.20E+00   13.3     0.00944554      -183.3421301256 -9.07E-03
+    12 Broy./Diag. 0.20E+00   12.4     0.00944554      -183.3421301256 -9.07E-03
   Decoupling Energy:                                               0.0269036254
-    13 Broy./Diag. 0.20E+00   13.2     0.00391763      -183.3737460575 -3.16E-02
+    13 Broy./Diag. 0.20E+00   12.3     0.00391763      -183.3737460575 -3.16E-02
   Decoupling Energy:                                               0.0269040277
-    14 Broy./Diag. 0.20E+00   13.4     0.00269015      -183.3721202908  1.63E-03
+    14 Broy./Diag. 0.20E+00   12.2     0.00269015      -183.3721202908  1.63E-03
   Decoupling Energy:                                               0.0269040634
-    15 Broy./Diag. 0.20E+00   12.9     0.00166903      -183.3721830994 -6.28E-05
+    15 Broy./Diag. 0.20E+00   12.3     0.00166903      -183.3721830994 -6.28E-05
   Decoupling Energy:                                               0.0269040587
-    16 Broy./Diag. 0.20E+00   12.5     0.00102158      -183.3745323265 -2.35E-03
+    16 Broy./Diag. 0.20E+00   12.3     0.00102158      -183.3745323265 -2.35E-03
   Decoupling Energy:                                               0.0269053636
-    17 Broy./Diag. 0.20E+00   12.5     0.00051202      -183.3765812982 -2.05E-03
+    17 Broy./Diag. 0.20E+00   12.3     0.00051202      -183.3765812982 -2.05E-03
   Decoupling Energy:                                               0.0269062442
-    18 Broy./Diag. 0.20E+00   12.5     0.00045711      -183.3766156179 -3.43E-05
+    18 Broy./Diag. 0.20E+00   12.4     0.00045711      -183.3766156179 -3.43E-05
   Decoupling Energy:                                               0.0269066977
-    19 Broy./Diag. 0.20E+00   12.5     0.00032593      -183.3767094647 -9.38E-05
+    19 Broy./Diag. 0.20E+00   12.7     0.00032593      -183.3767094647 -9.38E-05
   Decoupling Energy:                                               0.0269058625
-    20 Broy./Diag. 0.20E+00   12.4     0.00027569      -183.3786805158 -1.97E-03
+    20 Broy./Diag. 0.20E+00   12.3     0.00027569      -183.3786805158 -1.97E-03
   Decoupling Energy:                                               0.0269040674
-    21 Broy./Diag. 0.20E+00   12.1     0.00038153      -183.3825600549 -3.88E-03
+    21 Broy./Diag. 0.20E+00   12.3     0.00038153      -183.3825600548 -3.88E-03
   Decoupling Energy:                                               0.0269029643
-    22 Broy./Diag. 0.20E+00   12.0     0.00029780      -183.3847972179 -2.24E-03
+    22 Broy./Diag. 0.20E+00   12.1     0.00029780      -183.3847972179 -2.24E-03
   Decoupling Energy:                                               0.0269012854
-    23 Broy./Diag. 0.20E+00   11.9     0.00017683      -183.3881599713 -3.36E-03
+    23 Broy./Diag. 0.20E+00   12.0     0.00017683      -183.3881599713 -3.36E-03
   Decoupling Energy:                                               0.0269006927
-    24 Broy./Diag. 0.20E+00   11.8     0.00011577      -183.3892943679 -1.13E-03
+    24 Broy./Diag. 0.20E+00   12.3     0.00011577      -183.3892943679 -1.13E-03
   Decoupling Energy:                                               0.0268993299
-    25 Broy./Diag. 0.20E+00   11.6     0.00011731      -183.3920905745 -2.80E-03
+    25 Broy./Diag. 0.20E+00   12.4     0.00011731      -183.3920905745 -2.80E-03
   Decoupling Energy:                                               0.0268987001
-    26 Broy./Diag. 0.20E+00   11.6     0.00010602      -183.3934029914 -1.31E-03
+    26 Broy./Diag. 0.20E+00   12.3     0.00010602      -183.3934029914 -1.31E-03
   Decoupling Energy:                                               0.0268980431
-    27 Broy./Diag. 0.20E+00   11.6     0.00008426      -183.3946485915 -1.25E-03
+    27 Broy./Diag. 0.20E+00   12.1     0.00008426      -183.3946485915 -1.25E-03
   Decoupling Energy:                                               0.0268980535
-    28 Broy./Diag. 0.20E+00   11.6     0.00007177      -183.3945180389  1.31E-04
+    28 Broy./Diag. 0.20E+00   12.0     0.00007177      -183.3945180389  1.31E-04
   Decoupling Energy:                                               0.0268980049
-    29 Broy./Diag. 0.20E+00   11.7     0.00004336      -183.3944601191  5.79E-05
+    29 Broy./Diag. 0.20E+00   11.9     0.00004336      -183.3944601191  5.79E-05
   Decoupling Energy:                                               0.0268976655
-    30 Broy./Diag. 0.20E+00   11.8     0.00004140      -183.3949944554 -5.34E-04
+    30 Broy./Diag. 0.20E+00   11.9     0.00004140      -183.3949944554 -5.34E-04
   Decoupling Energy:                                               0.0268973563
-    31 Broy./Diag. 0.20E+00   11.6     0.00003065      -183.3955160694 -5.22E-04
+    31 Broy./Diag. 0.20E+00   12.0     0.00003065      -183.3955160695 -5.22E-04
   Decoupling Energy:                                               0.0268972406
-    32 Broy./Diag. 0.20E+00   11.6     0.00002965      -183.3957054617 -1.89E-04
+    32 Broy./Diag. 0.20E+00   12.1     0.00002965      -183.3957054618 -1.89E-04
   Decoupling Energy:                                               0.0268973413
-    33 Broy./Diag. 0.20E+00   11.6     0.00002875      -183.3955381936  1.67E-04
+    33 Broy./Diag. 0.20E+00   12.2     0.00002875      -183.3955381936  1.67E-04
   Decoupling Energy:                                               0.0268973860
-    34 Broy./Diag. 0.20E+00   11.6     0.00002696      -183.3955045361  3.37E-05
+    34 Broy./Diag. 0.20E+00   12.2     0.00002696      -183.3955045360  3.37E-05
   Decoupling Energy:                                               0.0268974301
-    35 Broy./Diag. 0.20E+00   11.6     0.00001477      -183.3955391620 -3.46E-05
+    35 Broy./Diag. 0.20E+00   12.3     0.00001477      -183.3955391620 -3.46E-05
   Decoupling Energy:                                               0.0268974392
-    36 Broy./Diag. 0.20E+00   11.6     0.00001341      -183.3955720906 -3.29E-05
+    36 Broy./Diag. 0.20E+00   12.2     0.00001341      -183.3955720906 -3.29E-05
   Decoupling Energy:                                               0.0268974407
-    37 Broy./Diag. 0.20E+00   11.5     0.00001124      -183.3955877338 -1.56E-05
+    37 Broy./Diag. 0.20E+00   12.2     0.00001124      -183.3955877336 -1.56E-05
   Decoupling Energy:                                               0.0268974361
-    38 Broy./Diag. 0.20E+00   11.5     0.00000916      -183.3955906220 -2.89E-06
+    38 Broy./Diag. 0.20E+00   12.2     0.00000916      -183.3955906217 -2.89E-06
   Decoupling Energy:                                               0.0268974261
-    39 Broy./Diag. 0.20E+00   11.5     0.00000721      -183.3955885769  2.05E-06
+    39 Broy./Diag. 0.20E+00   12.1     0.00000721      -183.3955885766  2.05E-06
   Decoupling Energy:                                               0.0268974180
-    40 Broy./Diag. 0.20E+00   11.5     0.00000601      -183.3955815352  7.04E-06
+    40 Broy./Diag. 0.20E+00   11.9     0.00000601      -183.3955815349  7.04E-06
   Decoupling Energy:                                               0.0268974075
-    41 Broy./Diag. 0.20E+00   11.4     0.00000370      -183.3955685234  1.30E-05
+    41 Broy./Diag. 0.20E+00   12.0     0.00000370      -183.3955685231  1.30E-05
   Decoupling Energy:                                               0.0268974084
-    42 Broy./Diag. 0.20E+00   11.2     0.00000304      -183.3955690461 -5.23E-07
+    42 Broy./Diag. 0.20E+00   12.0     0.00000304      -183.3955690458 -5.23E-07
   Decoupling Energy:                                               0.0268974139
-    43 Broy./Diag. 0.20E+00   11.3     0.00000339      -183.3955747586 -5.71E-06
+    43 Broy./Diag. 0.20E+00   12.0     0.00000339      -183.3955747581 -5.71E-06
   Decoupling Energy:                                               0.0268974149
-    44 Broy./Diag. 0.20E+00   11.3     0.00000259      -183.3955732375  1.52E-06
+    44 Broy./Diag. 0.20E+00   11.8     0.00000259      -183.3955732370  1.52E-06
   Decoupling Energy:                                               0.0268974143
-    45 Broy./Diag. 0.20E+00   11.2     0.00000201      -183.3955699130  3.32E-06
+    45 Broy./Diag. 0.20E+00   11.8     0.00000201      -183.3955699125  3.32E-06
   Decoupling Energy:                                               0.0268974130
-    46 Broy./Diag. 0.20E+00   11.3     0.00000175      -183.3955693773  5.36E-07
+    46 Broy./Diag. 0.20E+00   12.0     0.00000175      -183.3955693768  5.36E-07
   Decoupling Energy:                                               0.0268974113
-    47 Broy./Diag. 0.20E+00   11.3     0.00000091      -183.3955710752 -1.70E-06
+    47 Broy./Diag. 0.20E+00   11.5     0.00000091      -183.3955710749 -1.70E-06
   Decoupling Energy:                                               0.0268974104
-    48 Broy./Diag. 0.20E+00   11.2     0.00000059      -183.3955725725 -1.50E-06
+    48 Broy./Diag. 0.20E+00   10.5     0.00000059      -183.3955725723 -1.50E-06
   Decoupling Energy:                                               0.0268974091
-    49 Broy./Diag. 0.20E+00   11.2     0.00000034      -183.3955737223 -1.15E-06
+    49 Broy./Diag. 0.20E+00   10.4     0.00000034      -183.3955737221 -1.15E-06
   Decoupling Energy:                                               0.0268974082
-    50 Broy./Diag. 0.20E+00   11.2     0.00000033      -183.3955737165  5.85E-09
+    50 Broy./Diag. 0.20E+00    9.6     0.00000033      -183.3955737164  5.76E-09
   Decoupling Energy:                                               0.0268974070
-    51 Broy./Diag. 0.20E+00   11.3     0.00000022      -183.3955732897  4.27E-07
+    51 Broy./Diag. 0.20E+00    9.7     0.00000022      -183.3955732898  4.27E-07
   Decoupling Energy:                                               0.0268974063
-    52 Broy./Diag. 0.20E+00   11.2     0.00000024      -183.3955730885  2.01E-07
+    52 Broy./Diag. 0.20E+00    9.7     0.00000024      -183.3955730886  2.01E-07
   Decoupling Energy:                                               0.0268974058
-    53 Broy./Diag. 0.20E+00   11.2     0.00000019      -183.3955731370 -4.85E-08
+    53 Broy./Diag. 0.20E+00    9.8     0.00000019      -183.3955731372 -4.86E-08
   Decoupling Energy:                                               0.0268974054
-    54 Broy./Diag. 0.20E+00   11.2     0.00000016      -183.3955729458  1.91E-07
+    54 Broy./Diag. 0.20E+00    9.8     0.00000016      -183.3955729459  1.91E-07
   Decoupling Energy:                                               0.0268974051
-    55 Broy./Diag. 0.20E+00   11.4     0.00000012      -183.3955723732  5.73E-07
+    55 Broy./Diag. 0.20E+00    9.9     0.00000012      -183.3955723733  5.73E-07
   Decoupling Energy:                                               0.0268974051
-    56 Broy./Diag. 0.20E+00   11.4     0.00000010      -183.3955720265  3.47E-07
+    56 Broy./Diag. 0.20E+00    9.7     0.00000010      -183.3955720266  3.47E-07
 
   *** SCF run converged in    56 steps ***
 
@@ -1958,12 +1958,12 @@
 
   Overlap energy of the core charge distribution:               0.00000969007174
   Self energy of the core charge distribution:               -387.84330297109625
-  Core Hamiltonian energy:                                    118.73654804208279
-  Hartree energy:                                             134.43156550456251
-  Exchange-correlation energy:                                -39.47321896232552
-  Hartree-Fock Exchange energy:                                -9.24717332977662
+  Core Hamiltonian energy:                                    118.73654804212561
+  Hartree energy:                                             134.43156550447191
+  Exchange-correlation energy:                                -39.47321896235992
+  Hartree-Fock Exchange energy:                                -9.24717332976985
 
-  Total energy:                                              -183.39557202648132
+  Total energy:                                              -183.39557202655675
 
  MO| ALPHA EIGENVALUES AND OCCUPATION NUMBERS
  MO|
@@ -2206,7 +2206,7 @@
   Total Charge                                                            1.000
  !-----------------------------------------------------------------------------!
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -183.395572026481318
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -183.395572026556749
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -2431,7 +2431,7 @@
  marketing flops                    27.636357E+12
  -------------------------------------------------------------------------------
  # multiplications                            673
- max memory usage/rank              31.591944E+09
+ max memory usage/rank              31.600026E+09
  # max total images/rank                        1
  # max 3D layers                                1
  # MPI messages exchanged                    5384
@@ -2456,7 +2456,7 @@
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Bcast              208                     12.
  MP_Allreduce         3296                     63.
- MP_Alltoall          5859                 420386.
+ MP_Alltoall          5075                 371141.
  MP_ISend             5384                3994689.
  MP_IRecv             5384                3543400.
  -------------------------------------------------------------------------------
@@ -2483,43 +2483,43 @@
  -------------------------------------------------------------------------------
  ROUTINE                          CALLS           SELF TIME          TOTAL TIME
                                           AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
- library                           3954     0.000     0.000   131.463   137.868
- 2d_local                          1969     0.011     0.013    89.341    95.202
- 2d_l_bw_o_450_450_113              728    23.927    47.870    23.927    47.870
- 2d_l_fw_o_450_450_113              563    21.939    43.928    21.939    43.928
- 1d_local                          1969     0.010     0.012    42.117    42.856
- 1d_l_bw_o_450_50625                728    24.362    24.653    24.362    24.653
- 1d_l_fw_o_450_50625                563    16.039    16.096    16.039    16.096
- 2d_l_fw_o_256_256_64               114     1.886     1.916     1.886     1.916
- 2d_l_bw_o_256_256_64               112     1.212     1.409     1.212     1.409
- 1d_l_bw_o_256_16385                112     0.109     0.437     0.109     0.437
- 1d_l_fw_o_256_16385                114     0.100     0.400     0.100     0.400
- 2d_l_bw_o_150_150_38               112     0.064     0.129     0.064     0.129
- 2d_l_fw_o_150_150_38               114     0.054     0.113     0.054     0.113
- 1d_l_fw_o_150_5625                 114     0.073     0.079     0.073     0.079
- 1d_l_bw_o_150_5625                 112     0.069     0.071     0.069     0.071
- 2d_l_bw_o_90_90_23                 112     0.025     0.051     0.025     0.051
- 2d_l_fw_o_90_90_23                 114     0.019     0.039     0.019     0.039
- 1d_l_fw_o_90_2026                  114     0.005     0.018     0.005     0.018
- 1d_l_bw_o_90_2026                  112     0.004     0.014     0.004     0.014
+ library                           3954     0.000     0.000   133.812   139.901
+ 2d_local                          1969     0.012     0.013    89.413    95.153
+ 2d_l_bw_o_450_450_113              728    23.789    47.801    23.789    47.801
+ 1d_local                          1969     0.011     0.012    44.393    45.204
+ 2d_l_fw_o_450_450_113              563    22.132    44.287    22.132    44.287
+ 1d_l_bw_o_450_50625                728    24.298    24.505    24.298    24.505
+ 1d_l_fw_o_450_50625                563    18.456    18.502    18.456    18.502
+ 2d_l_fw_o_256_256_64               114     1.712     1.718     1.712     1.718
+ 2d_l_bw_o_256_256_64               112     1.164     1.325     1.164     1.325
+ 1d_l_bw_o_256_16385                112     0.113     0.452     0.113     0.452
+ 1d_l_fw_o_256_16385                114     0.104     0.416     0.104     0.416
+ 2d_l_bw_o_150_150_38               112     0.057     0.113     0.057     0.113
+ 2d_l_fw_o_150_150_38               114     0.050     0.103     0.050     0.103
+ 1d_l_fw_o_150_5625                 114     0.075     0.079     0.075     0.079
+ 1d_l_bw_o_150_5625                 112     0.070     0.076     0.070     0.076
+ 2d_l_bw_o_90_90_23                 112     0.021     0.043     0.021     0.043
+ 2d_l_fw_o_90_90_23                 114     0.016     0.031     0.016     0.031
+ 1d_l_fw_o_90_2026                  114     0.004     0.018     0.004     0.018
+ 1d_l_bw_o_90_2026                  112     0.003     0.012     0.003     0.012
  register_2d_local                    8     0.000     0.000     0.005     0.006
  register_2d_l_fw_o_450_450_113       1     0.001     0.001     0.001     0.001
  register_2d_l_fw_o_90_90_23          1     0.001     0.001     0.001     0.001
  register_2d_l_fw_o_150_150_38        1     0.000     0.001     0.000     0.001
  register_1d_local                    8     0.000     0.000     0.001     0.001
  register_2d_l_bw_o_450_450_113       1     0.000     0.001     0.000     0.001
- register_2d_l_bw_o_90_90_23          1     0.000     0.001     0.000     0.001
  register_2d_l_fw_o_256_256_64        1     0.001     0.001     0.001     0.001
+ register_2d_l_bw_o_90_90_23          1     0.000     0.001     0.000     0.001
  register_2d_l_bw_o_150_150_38        1     0.000     0.000     0.000     0.000
  register_2d_l_bw_o_256_256_64        1     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_450_50625         1     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_450_50625         1     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_90_2026           1     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_90_2026           1     0.000     0.000     0.000     0.000
- register_1d_l_bw_o_256_16385         1     0.000     0.000     0.000     0.000
+ register_1d_l_fw_o_150_5625          1     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_150_5625          1     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_256_16385         1     0.000     0.000     0.000     0.000
- register_1d_l_fw_o_150_5625          1     0.000     0.000     0.000     0.000
+ register_1d_l_bw_o_256_16385         1     0.000     0.000     0.000     0.000
  -------------------------------------------------------------------------------
 
  -------------------------------------------------------------------------------
@@ -2531,7 +2531,7 @@
  Host                                                  6         368         368
  -------------------------------------------------------------------------------
 
- MEMORY| Estimated peak process memory [MiB]                               22733
+ MEMORY| Estimated peak process memory [MiB]                               22745
 
  -------------------------------------------------------------------------------
  ----                             MULTIGRID INFO                            ----
@@ -2551,7 +2551,7 @@
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Group                9
  MP_Bcast              386                 245078.
- MP_Allreduce        11288                  36197.
+ MP_Allreduce        11286                  36203.
  MP_Sync               120
  MP_Alltoall          2350              418077659.
  MP_SendRecv           796                3807081.
@@ -2695,59 +2695,57 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.031    0.032  709.405  709.405
- qs_energies                          1  2.0    0.000    0.000  707.580  707.580
- scf_env_do_scf                       1  3.0    0.000    0.000  701.911  701.911
- scf_env_do_scf_inner_loop           56  4.0    0.005    0.011  701.910  701.911
- qs_ks_update_qs_env                 56  5.0    0.001    0.001  521.901  521.903
- rebuild_ks_matrix                   56  6.0    0.000    0.000  521.872  521.872
- qs_ks_build_kohn_sham_matrix        56  7.0    0.013    0.013  521.872  521.872
- qs_vxc_create                       56  8.0    0.001    0.001  382.806  382.908
- xc_vxc_pw_create                    56  9.0    9.313    9.385  382.805  382.907
- fft_wrap_pw1pw2                   1969  9.8    0.042    0.047  334.845  348.590
- fft_wrap_pw1pw2_300               1291 11.0   10.889   11.021  321.675  335.423
- fft3d_ps                          1969 11.8  181.805  188.463  265.984  279.888
- xc_rho_set_and_dset_create          56 10.0   20.850   21.029  230.039  244.629
- xc_pw_divergence                   112 10.0   10.964   10.969  137.501  151.659
- xc_functional_eval                 112 11.0    0.002    0.002  126.215  140.863
- qs_rho_update_rho_low               57  5.0    0.001    0.001  109.013  109.013
- calculate_rho_elec                 114  6.0    5.865    5.919  109.012  109.012
- xwpbe_lsd_eval                      56 12.0   92.248  105.146   92.248  105.146
- density_rs2pw                      114  7.0    0.007    0.007   74.153   74.461
- mp_alltoall_z22v                  1969 13.8   47.792   66.818   47.792   66.818
- gspace_mixing                       55  5.0   13.473   13.545   65.550   65.550
- hfx_ks_matrix                       56  8.0    0.002    0.002   63.513   63.515
- hfx_ri_rs_gamma_update_ks           56  9.0    0.005    0.005   63.502   63.505
- yz_to_x                            905 12.5   10.891   10.998   41.312   60.277
- sum_up_and_integrate                56  8.0    0.002    0.002   51.934   51.934
- integrate_v_rspace                 112  9.0    0.005    0.005   50.321   50.333
- potential_pw2rs                    112 10.0    0.179    0.182   48.238   48.250
- x_to_yz                           1064 13.1   25.464   25.626   42.836   44.348
- pbe_lsd_eval                        56 12.0   33.965   35.884   33.965   35.884
- setup_hfx_ri_rs_gamma                1 10.0    0.001    0.001   32.040   32.040
- exchange_matrix_gamma               56 10.0    0.000    0.000   30.916   30.933
- contract_grid_block_batches         56 11.0    0.001    0.002   30.916   30.932
- grid_collocate_task_list           114  7.0   28.471   28.746   28.471   28.746
- build_ri_rs_grid_and_Z_lP_gamm       1 11.0    0.000    0.001   28.596   28.596
- dbcsr_multiply_generic             673 12.2    0.037    0.044   27.413   28.006
- broyden_mixing                      55  6.0   26.613   26.638   26.828   26.851
- pw_scatter_p                      1064 12.1   22.111   22.184   22.111   22.184
- multiply_cannon                    673 13.2    0.099    0.101   20.610   22.141
- multiply_cannon_loop               673 14.2    0.024    0.027   18.844   20.130
- multiply_cannon_multrec           1346 15.2   17.400   18.487   17.436   18.529
- pw_gather_p                        905 11.5   16.608   16.697   16.608   16.697
- qs_ks_ddapc                         56  8.0    0.001    0.001   16.360   16.475
- optimize_ri_rs_grid                  1 12.0    0.000    0.000   16.305   16.305
- optimize_grid_coordinates            1 13.0    1.723    1.817   15.761   15.761
+ CP2K                                 1  1.0    0.027    0.028  694.074  694.074
+ qs_energies                          1  2.0    0.000    0.000  692.292  692.292
+ scf_env_do_scf                       1  3.0    0.000    0.000  686.989  686.989
+ scf_env_do_scf_inner_loop           56  4.0    0.004    0.009  686.989  686.989
+ qs_ks_update_qs_env                 56  5.0    0.001    0.001  503.477  503.479
+ rebuild_ks_matrix                   56  6.0    0.000    0.000  503.459  503.459
+ qs_ks_build_kohn_sham_matrix        56  7.0    0.013    0.014  503.458  503.459
+ qs_vxc_create                       56  8.0    0.001    0.001  367.882  367.981
+ xc_vxc_pw_create                    56  9.0    9.288    9.401  367.881  367.980
+ fft_wrap_pw1pw2                   1969  9.8    0.043    0.047  340.953  353.232
+ fft_wrap_pw1pw2_300               1291 11.0   11.282   11.414  328.145  340.317
+ fft3d_ps                          1969 11.8  185.156  191.205  269.092  281.647
+ xc_rho_set_and_dset_create          56 10.0   21.310   21.389  212.300  225.821
+ xc_pw_divergence                   112 10.0   11.174   11.198  140.202  152.793
+ xc_functional_eval                 112 11.0    0.002    0.002  108.723  122.193
+ qs_rho_update_rho_low               57  5.0    0.001    0.001  112.160  112.160
+ calculate_rho_elec                 114  6.0    4.967    4.996  112.159  112.160
+ xwpbe_lsd_eval                      56 12.0   79.284   91.069   79.284   91.069
+ density_rs2pw                      114  7.0    0.007    0.007   77.324   77.489
+ gspace_mixing                       55  5.0   12.870   12.956   66.889   66.889
+ mp_alltoall_z22v                  1969 13.8   48.091   65.499   48.091   65.499
+ yz_to_x                            905 12.5   11.564   11.625   41.430   58.816
+ hfx_ks_matrix                       56  8.0    0.002    0.002   57.567   57.569
+ hfx_ri_rs_gamma_update_ks           56  9.0    0.004    0.004   57.557   57.559
+ sum_up_and_integrate                56  8.0    0.002    0.002   54.214   54.215
+ integrate_v_rspace                 112  9.0    0.005    0.005   52.542   52.548
+ potential_pw2rs                    112 10.0    0.181    0.182   50.823   50.831
+ x_to_yz                           1064 13.1   24.250   24.464   42.474   43.662
+ pbe_lsd_eval                        56 12.0   29.438   31.122   29.438   31.122
+ grid_collocate_task_list           114  7.0   29.497   29.661   29.497   29.661
+ exchange_matrix_gamma               56 10.0    0.000    0.000   29.332   29.351
+ contract_grid_block_batches         56 11.0    0.001    0.001   29.331   29.351
+ broyden_mixing                      55  6.0   28.201   28.226   28.428   28.461
+ setup_hfx_ri_rs_gamma                1 10.0    0.001    0.001   27.887   27.887
+ dbcsr_multiply_generic             673 12.2    0.034    0.035   25.759   26.194
+ build_ri_rs_grid_and_Z_lP_gamm       1 11.0    0.000    0.001   24.691   24.691
+ pw_scatter_p                      1064 12.1   22.410   22.501   22.410   22.501
+ multiply_cannon                    673 13.2    0.094    0.098   19.190   20.528
+ multiply_cannon_loop               673 14.2    0.021    0.022   17.425   18.782
+ pw_gather_p                        905 11.5   17.499   17.667   17.499   17.667
+ multiply_cannon_multrec           1346 15.2   15.815   16.791   15.852   16.834
+ qs_ks_ddapc                         56  8.0    0.001    0.001   16.398   16.493
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 0
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-26 17:29:27.771
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-26 22:37:27.292
  ***** ** ***  *** **   PROGRAM RAN ON                                    <node>
  **    ****   ******    PROGRAM RAN BY                                  <user>
- ***** **    ** ** **   PROGRAM PROCESS ID                               3214556
+ ***** **    ** ** **   PROGRAM PROCESS ID                               2081808
   **** **  *******  **  PROGRAM STOPPED IN <path>
-                                           /80_broyden_copper_q19/final/c6/azuri
+                                           /80_broyden_copper_q19/final/c8/azuri
                                            n_four_ligands
