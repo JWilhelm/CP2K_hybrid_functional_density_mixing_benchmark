@@ -8,20 +8,22 @@ Broyden, Pulay and multisecant mixing mix the electron density on the grid. Hart
 
 ## All test cases
 
-HSE06 with RI-RS Hartree-Fock exchange, `METHOD BROYDEN_MIXING`, `ALPHA 0.2`, `BETA 0.5`, `EPS_SCF 1.0E-7`. Every run used 4 MPI ranks with 8 threads each; four to six runs shared one node with 192 cores. The run time per step therefore depends on the other runs of the node: in the pull request runs of the two small complexes, where five molecules ran at the same time, the Fourier transforms (not changed by the pull request) took about 25 % more time per call. Current CP2K master: commit c9a0c4545 (the revision number in the outputs is the one of the first configuration of the build directory).
+HSE06 with RI-RS Hartree-Fock exchange, `METHOD BROYDEN_MIXING`, `ALPHA 0.2`, `BETA 0.5`, `EPS_SCF 1.0E-7`. Every run used 4 MPI ranks with 8 threads each; four runs shared one node with 128 cores, with the same distribution of the runs for both versions. Current CP2K master: commit 9db05bb9ed.
 
 | System | SCF steps, master | SCF steps, pull request | Run time (s), master | Run time (s), pull request | Memory per process (GB), master | Memory per process (GB), pull request |
 |---|---|---|---|---|---|---|
-| Azurin, Cu(II) site, 39 atoms | not converged in 100 | 56 | 1170 (SCF steps only) | 694 | not printed | 22.7 |
-| Stellacyanin, Cu(II) site, 39 atoms | not converged in 100 | 63 | 1122 (SCF steps only) | 728 | not printed | 22.8 |
-| Multicopper oxidase, Cu(II) site, 39 atoms | not converged in 100 | 57 | 1154 (SCF steps only) | 687 | not printed | 22.8 |
-| [CuCl₄]²⁻ | 60 | 54 | 526 | 600 | 21.7 | 22.4 |
-| [Cu(NH₃)₄]²⁺ | 69 | 56 | 620 | 623 | 21.7 | 22.4 |
-| Bulk Cu, `8x8x8` k-points | 29 | 20 | 943 | 707 | 2.5 | 2.6 |
-| Bulk Fe, `8x8x8` k-points | 36 | 29 | 294 | 237 | 2.1 | 2.3 |
-| Bulk Al, `8x8x8` k-points | 14 | 13 | 50 | 51 | 1.4 | 1.4 |
-| Al(100) slab, 8 layers, periodic in x and y, `6×6` k-points | 52 | 37 | 35 | 27 | 0.9 | 1.0 |
-| FeO, `4x4x4` k-points | not converged in 200 | not converged in 200 | 1090 | 909 | 2.3 | 2.4 |
+| Azurin, Cu(II) site, 39 atoms | not converged in 100 | 60 | 3662 (SCF steps only) | 2408 | 21.9 | 22.7 |
+| Stellacyanin, Cu(II) site, 39 atoms | not converged in 100 | 66 | 3559 (SCF steps only) | 2557 | 22.0 | 22.8 |
+| Multicopper oxidase, Cu(II) site, 39 atoms | not converged in 100 | 56 | 3529 (SCF steps only) | 1953 | 22.0 | 22.7 |
+| [CuCl₄]²⁻ | 63 | 56 | 2202 | 1844 | 21.6 | 22.3 |
+| [Cu(NH₃)₄]²⁺ | 63 | 55 | 2118 | 2026 | 21.6 | 22.3 |
+| Bulk Cu, `8x8x8` k-points | 29 | 20 | 1805 | 1810 | 2.4 | 2.5 |
+| Bulk Fe, `8x8x8` k-points | 36 | 29 | 487 | 499 | 2.0 | 2.3 |
+| Bulk Al, `8x8x8` k-points | 14 | 13 | 128 | 111 | 1.3 | 1.4 |
+| Al(100) slab, 8 layers, periodic in x and y, `6×6` k-points | 52 | 37 | 62 | 50 | 0.9 | 1.0 |
+| FeO, `4x4x4` k-points | not converged in 200 | not converged in 200 | 2359 | 2408 | 2.3 | 2.3 |
+
+The run stops when the SCF does not converge in 100 steps, before the memory is printed. The memory of the current CP2K master for the three protein sites is therefore from a second run with 15 SCF steps and `IGNORE_CONVERGENCE_FAILURE T`. In bulk Cu and Fe, most of the run time is spent before the first SCF step (RI-RS coefficients), so fewer SCF steps do not shorten the run.
 
 FeO starts from the atomic guess. The two runs approach different SCF solutions, and neither reaches the threshold.
 

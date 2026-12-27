@@ -18,28 +18,26 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-26 17:17:32.869
- ***** ** ***  *** **   PROGRAM STARTED ON                                <node>
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-27 11:46:26.782
+ ***** ** ***  *** **   PROGRAM STARTED ON                              <node>
  **    ****   ******    PROGRAM STARTED BY                              <user>
- ***** **    ** ** **   PROGRAM PROCESS ID                               4062581
+ ***** **    ** ** **   PROGRAM PROCESS ID                               2777939
   **** **  *******  **  PROGRAM STARTED IN <path>
-                                           /80_broyden_copper_q19/final/m0/multi
-                                           copper_oxidase_four_ligands
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
- CP2K| source code revision number:                                   2688309a6d
+ CP2K| source code revision number:                                   9db05bb9ed
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-26 15:49:03
- CP2K| Program compiled on                                                <node>
+ CP2K| Program compiled at                                   2026-12-27 11:36:23
+ CP2K| Program compiled on                                                      
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
- CP2K| Program compiled in                              <path>
+ CP2K| Program compiled in                            <path>
  CP2K| Program executable     <path>
- CP2K|                        opper_q19/runtime_m0/cp2k.psmp
+ CP2K|                        <path>
  CP2K| Data directory path    <path>
- CP2K|                        ment_branch/source/data
+ CP2K|                        <path>
  CP2K| Input file name                                                   run.inp
 
  GLOBAL| Force Environment number                                              1
@@ -66,17 +64,17 @@
  GLOBAL| Number of threads for this process                                    8
  GLOBAL| This output is from process                                           0
  GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                       512M
- GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+ GLOBAL| CPU model name                          AMD EPYC 7763 64-Core Processor
 
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
- MEMORY| MemTotal            791030252     791030252     791030252     791030252
- MEMORY| MemFree             758144744     758144744     758144744     758144744
+ MEMORY| MemTotal            263881348     263881348     263881348     263881348
+ MEMORY| MemFree             248603864     248603864     248622820     248618081
  MEMORY| Buffers                     0             0             0             0
- MEMORY| Cached                1553424       1553424       1553424       1553424
- MEMORY| Slab                  2322912       2322912       2322912       2322912
- MEMORY| SReclaimable           899288        899288        899288        899288
- MEMORY| MemLikelyFree       754272596     754272596     754272596     754272596
+ MEMORY| Cached                5010108       5006284       5010108       5007240
+ MEMORY| Slab                  1563864       1563624       1563864       1563684
+ MEMORY| SReclaimable           539892        539892        539892        539892
+ MEMORY| MemLikelyFree       249356284     249356284     249371464     249367669
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -1546,7 +1544,7 @@
 
  Energy components [Hartree]           Total Energy ::          -48.209184373930
                                         Band Energy ::           -3.886227420515
-                                     Kinetic Energy ::           68.283491270946
+                                     Kinetic Energy ::           68.283491270947
                                    Potential Energy ::         -116.492675644877
                                       Virial (-V/T) ::            1.706015223836
                                         Core Energy ::          -87.537989660245
@@ -1665,7 +1663,7 @@
                           1        0.390746E-02                  -0.423900615919
                           2        0.337661E-03                  -0.423911792000
                           3        0.312354E-04                  -0.423911937412
-                          4        0.663190E-08                  -0.423911938253
+                          4        0.663189E-08                  -0.423911938253
 
  Energy components [Hartree]           Total Energy ::           -0.423911938253
                                         Band Energy ::           -0.195632195756
@@ -1707,18 +1705,18 @@
                           4        0.406158E-03                  -9.546923078177
                           5        0.292080E-05                  -9.546923124546
                           6        0.137097E-05                  -9.546923124548
-                          7        0.361690E-08                  -9.546923124548
+                          7        0.361704E-08                  -9.546923124548
 
  Energy components [Hartree]           Total Energy ::           -9.546923124548
                                         Band Energy ::           -2.056951815210
-                                     Kinetic Energy ::            6.745330476959
+                                     Kinetic Energy ::            6.745330476958
                                    Potential Energy ::          -16.292253601507
                                       Virial (-V/T) ::            2.415338085682
                                         Core Energy ::          -15.542296840656
                                           XC Energy ::           -2.162969806252
-                                     Coulomb Energy ::            8.158343522360
-                       Total Pseudopotential Energy ::          -22.324929119248
-                       Local Pseudopotential Energy ::          -23.268200851558
+                                     Coulomb Energy ::            8.158343522359
+                       Total Pseudopotential Energy ::          -22.324929119247
+                       Local Pseudopotential Energy ::          -23.268200851557
                     Nonlocal Pseudopotential Energy ::            0.943271732310
                                         Confinement ::            0.373018016331
 
@@ -1772,7 +1770,7 @@
  AUTO_RI| RI basis from the natural orbitals of the density matrix
  
  AUTO_RI| Number of automatic RI functions for χ, ε, W:                     2492
- AUTO_RI| Total RI basis optimization time:                                2.6 s
+ AUTO_RI| Total RI basis optimization time:                                5.6 s
  RI-RS basis radii (Å):
      Kind  Elem     r_AO (Å)     r_RI (Å)
         1    Cu       10.0877        7.1331
@@ -1791,21 +1789,21 @@
  Minimum number of atoms in cluster for grid optimization (H):                 2
  Maximum number of atoms in cluster for grid optimization (Cu, S):             6
  RI-RS grid maximum evaluations (MAX_ITER):                                  200
- RI-RS grid initial normalized error                          1.127723665305E-02
+ RI-RS grid initial normalized error                          1.127723665296E-02
  
- RI-RS grid eval   1 / 200,   3C error: 1.1E-02          Execution time    0.1 s
- RI-RS grid eval   3 / 200,   3C error: 1.0E-02          Execution time    0.1 s
- RI-RS grid eval  10 / 200,   3C error: 5.0E-03          Execution time    0.1 s
- RI-RS grid eval  30 / 200,   3C error: 9.2E-05          Execution time    0.1 s
- RI-RS grid eval 100 / 200,   3C error: 1.0E-05          Execution time    0.1 s
- RI-RS grid eval 200 / 200,   3C error: 3.9E-06          Execution time    0.1 s
+ RI-RS grid eval   1 / 200,   3C error: 1.1E-02          Execution time    0.2 s
+ RI-RS grid eval   3 / 200,   3C error: 1.0E-02          Execution time    0.2 s
+ RI-RS grid eval  10 / 200,   3C error: 5.0E-03          Execution time    0.2 s
+ RI-RS grid eval  30 / 200,   3C error: 7.7E-05          Execution time    0.2 s
+ RI-RS grid eval 100 / 200,   3C error: 1.0E-05          Execution time    0.2 s
+ RI-RS grid eval 200 / 200,   3C error: 3.9E-06          Execution time    0.2 s
  
  Normalized 3C error:                                                    3.9E-06
  Maximum absolute 3C error:                                              1.4E-02
  
  Total grid points used for RI-RS:                                          5796
  
- RI-RS grid optimization completed,                      Execution time   21.2 s
+ RI-RS grid optimization completed,                      Execution time   34.7 s
  
  RI-RS grid row-blocks of ϕ_μ(r_l)                                           212
  RI-RS grid points per block (max)                                            32
@@ -1824,217 +1822,217 @@
  Z_lP fit on all grid points: number of grid points                         5796
  Z_lP fit on all grid points: D_ll' (distributed)                        0.27 GB
 
- Computed Z_lP (all MPI ranks) for all atoms,            Execution time   12.1 s
+ Computed Z_lP (all MPI ranks) for all atoms,            Execution time   36.0 s
 
- Built RI-RS representation,                             Execution time   34.0 s
+ Built RI-RS representation,                             Execution time   72.5 s
  RI-RS HFX: radius of the truncated Coulomb RI metric (Å)                  3.000
  RI-RS HFX: RI-RS grid points                                               5796
  RI-RS HFX: RI basis functions                                              2492
  RI-RS HFX: grid panels                                                        1
- RI-RS HFX: set-up of the geometry,                      Execution time   37.4 s
+ RI-RS HFX: set-up of the geometry,                      Execution time   80.6 s
  
- RI-RS HFX: first exchange build,                        Execution time    0.6 s
+ RI-RS HFX: first exchange build,                        Execution time    1.4 s
  RI-RS HFX: panels Z_p Ṽ Zᵀ kept for the SCF                          0 of     1
  RI-RS HFX: memory of the kept panels per MPI process (GB)                 0.000
-     1 NoMix/Diag. 0.20E+00   44.9     0.62641416      -182.5440739641 -1.83E+02
-  Decoupling Energy:                                               0.0279581369
-     2 Broy./Diag. 0.20E+00   12.9     0.10942016      -168.1539695020  1.44E+01
-  Decoupling Energy:                                               0.0274143005
-     3 Broy./Diag. 0.20E+00   12.9     0.48462107      -177.1043904329 -8.95E+00
-  Decoupling Energy:                                               0.0275685386
-     4 Broy./Diag. 0.20E+00   13.0     0.06397639      -184.4029984667 -7.30E+00
-  Decoupling Energy:                                               0.0276635561
-     5 Broy./Diag. 0.20E+00   13.2     0.03001011      -180.9601552027  3.44E+00
-  Decoupling Energy:                                               0.0275428869
-     6 Broy./Diag. 0.20E+00   13.1     0.41068292      -178.4280682256  2.53E+00
-  Decoupling Energy:                                               0.0273459088
-     7 Broy./Diag. 0.20E+00   13.1     0.08782494      -178.3934299352  3.46E-02
-  Decoupling Energy:                                               0.0273504218
-     8 Broy./Diag. 0.20E+00   13.1     0.02932533      -180.5501582248 -2.16E+00
-  Decoupling Energy:                                               0.0272290830
-     9 Broy./Diag. 0.20E+00   13.1     0.03965815      -182.3302493136 -1.78E+00
-  Decoupling Energy:                                               0.0271316369
-    10 Broy./Diag. 0.20E+00   13.2     0.03496662      -184.2326120923 -1.90E+00
-  Decoupling Energy:                                               0.0270326687
-    11 Broy./Diag. 0.20E+00   13.1     0.06137391      -184.6523770982 -4.20E-01
-  Decoupling Energy:                                               0.0270001755
-    12 Broy./Diag. 0.20E+00   13.1     0.07348495      -184.7524450353 -1.00E-01
-  Decoupling Energy:                                               0.0270266660
-    13 Broy./Diag. 0.20E+00   13.1     0.01971136      -184.1810480543  5.71E-01
-  Decoupling Energy:                                               0.0270034730
-    14 Broy./Diag. 0.20E+00   13.1     0.02709439      -183.2399159508  9.41E-01
-  Decoupling Energy:                                               0.0269837760
-    15 Broy./Diag. 0.20E+00   12.6     0.05841663      -183.2317047040  8.21E-03
-  Decoupling Energy:                                               0.0269915717
-    16 Broy./Diag. 0.20E+00   12.7     0.05773553      -183.5370542928 -3.05E-01
-  Decoupling Energy:                                               0.0269845031
-    17 Broy./Diag. 0.20E+00   12.7     0.05758177      -183.6026264380 -6.56E-02
-  Decoupling Energy:                                               0.0269854743
-    18 Broy./Diag. 0.20E+00   12.6     0.04385119      -183.6864837564 -8.39E-02
-  Decoupling Energy:                                               0.0269895928
-    19 Broy./Diag. 0.20E+00   12.7     0.02583075      -183.7375190664 -5.10E-02
-  Decoupling Energy:                                               0.0269848203
-    20 Broy./Diag. 0.20E+00   12.5     0.01945551      -183.8283238799 -9.08E-02
-  Decoupling Energy:                                               0.0269934311
-    21 Broy./Diag. 0.20E+00   12.2     0.01189493      -183.8097978237  1.85E-02
-  Decoupling Energy:                                               0.0269656794
-    22 Broy./Diag. 0.20E+00   12.2     0.01442756      -183.6513711606  1.58E-01
-  Decoupling Energy:                                               0.0269900503
-    23 Broy./Diag. 0.20E+00   12.3     0.00259341      -183.6094723804  4.19E-02
-  Decoupling Energy:                                               0.0270430765
-    24 Broy./Diag. 0.20E+00   12.3     0.04539579      -183.5316129604  7.79E-02
-  Decoupling Energy:                                               0.0271014228
-    25 Broy./Diag. 0.20E+00   12.1     0.10851348      -183.3665767651  1.65E-01
-  Decoupling Energy:                                               0.0270196430
-    26 Broy./Diag. 0.20E+00   12.1     0.03902295      -183.1987093691  1.68E-01
-  Decoupling Energy:                                               0.0269862180
-    27 Broy./Diag. 0.20E+00   12.1     0.01234528      -183.3001909040 -1.01E-01
-  Decoupling Energy:                                               0.0269801387
-    28 Broy./Diag. 0.20E+00   12.2     0.00350785      -183.3907804064 -9.06E-02
-  Decoupling Energy:                                               0.0269721462
-    29 Broy./Diag. 0.20E+00   12.2     0.00686332      -183.4006776397 -9.90E-03
-  Decoupling Energy:                                               0.0269677834
-    30 Broy./Diag. 0.20E+00   12.1     0.00745728      -183.3829472321  1.77E-02
-  Decoupling Energy:                                               0.0269668255
-    31 Broy./Diag. 0.20E+00   12.0     0.00341508      -183.3731020970  9.85E-03
-  Decoupling Energy:                                               0.0269742365
-    32 Broy./Diag. 0.20E+00   12.0     0.01620673      -183.3667169220  6.39E-03
-  Decoupling Energy:                                               0.0269683278
-    33 Broy./Diag. 0.20E+00   12.0     0.00973213      -183.3260618453  4.07E-02
-  Decoupling Energy:                                               0.0269689078
-    34 Broy./Diag. 0.20E+00   12.1     0.01439436      -183.3132250408  1.28E-02
-  Decoupling Energy:                                               0.0269699528
-    35 Broy./Diag. 0.20E+00   12.1     0.01609144      -183.2831112596  3.01E-02
-  Decoupling Energy:                                               0.0269693247
-    36 Broy./Diag. 0.20E+00   12.1     0.01633848      -183.2523989155  3.07E-02
-  Decoupling Energy:                                               0.0269681784
-    37 Broy./Diag. 0.20E+00   12.1     0.01800805      -183.2229572866  2.94E-02
-  Decoupling Energy:                                               0.0269671879
-    38 Broy./Diag. 0.20E+00   12.0     0.01882474      -183.1861806472  3.68E-02
-  Decoupling Energy:                                               0.0269684246
-    39 Broy./Diag. 0.20E+00   12.0     0.02518574      -183.1420962513  4.41E-02
-  Decoupling Energy:                                               0.0269721239
-    40 Broy./Diag. 0.20E+00   11.9     0.02542136      -183.0763700833  6.57E-02
-  Decoupling Energy:                                               0.0269686608
-    41 Broy./Diag. 0.20E+00   11.9     0.02137366      -183.0136716295  6.27E-02
-  Decoupling Energy:                                               0.0269634726
-    42 Broy./Diag. 0.20E+00   12.0     0.01609718      -182.9694490258  4.42E-02
-  Decoupling Energy:                                               0.0269603743
-    43 Broy./Diag. 0.20E+00   12.2     0.01130895      -182.9334393500  3.60E-02
-  Decoupling Energy:                                               0.0269648100
-    44 Broy./Diag. 0.20E+00   12.2     0.01938479      -182.8875348635  4.59E-02
-  Decoupling Energy:                                               0.0269759128
-    45 Broy./Diag. 0.20E+00   12.3     0.00870416      -182.8363356190  5.12E-02
-  Decoupling Energy:                                               0.0269804099
-    46 Broy./Diag. 0.20E+00   12.1     0.01407889      -182.8966971863 -6.04E-02
-  Decoupling Energy:                                               0.0269723975
-    47 Broy./Diag. 0.20E+00   12.1     0.02584992      -182.9826037481 -8.59E-02
-  Decoupling Energy:                                               0.0269436903
-    48 Broy./Diag. 0.20E+00   12.2     0.06651452      -183.1403991523 -1.58E-01
-  Decoupling Energy:                                               0.0269315023
-    49 Broy./Diag. 0.20E+00   12.0     0.07810872      -183.3891218643 -2.49E-01
-  Decoupling Energy:                                               0.0269333885
-    50 Broy./Diag. 0.20E+00   11.9     0.05829678      -183.5493904138 -1.60E-01
-  Decoupling Energy:                                               0.0269483797
-    51 Broy./Diag. 0.20E+00   12.0     0.04578930      -183.6015559040 -5.22E-02
-  Decoupling Energy:                                               0.0269395268
-    52 Broy./Diag. 0.20E+00   11.9     0.04817617      -183.6526246120 -5.11E-02
-  Decoupling Energy:                                               0.0269331387
-    53 Broy./Diag. 0.20E+00   12.0     0.04967588      -183.7530048461 -1.00E-01
-  Decoupling Energy:                                               0.0269303271
-    54 Broy./Diag. 0.20E+00   12.0     0.03870786      -183.8581402792 -1.05E-01
-  Decoupling Energy:                                               0.0269244364
-    55 Broy./Diag. 0.20E+00   11.9     0.00988749      -183.9076608618 -4.95E-02
-  Decoupling Energy:                                               0.0269461138
-    56 Broy./Diag. 0.20E+00   11.9     0.04786389      -183.8163570235  9.13E-02
-  Decoupling Energy:                                               0.0269655054
-    57 Broy./Diag. 0.20E+00   11.9     0.06480515      -183.6043819149  2.12E-01
-  Decoupling Energy:                                               0.0269769332
-    58 Broy./Diag. 0.20E+00   11.6     0.05285600      -183.4543139502  1.50E-01
-  Decoupling Energy:                                               0.0269775059
-    59 Broy./Diag. 0.20E+00   11.4     0.02914208      -183.3797919549  7.45E-02
-  Decoupling Energy:                                               0.0269719123
-    60 Broy./Diag. 0.20E+00   11.5     0.00873171      -183.3706809115  9.11E-03
-  Decoupling Energy:                                               0.0269717362
-    61 Broy./Diag. 0.20E+00   11.4     0.00408944      -183.3961472274 -2.55E-02
-  Decoupling Energy:                                               0.0269714394
-    62 Broy./Diag. 0.20E+00   11.4     0.00768855      -183.3924382068  3.71E-03
-  Decoupling Energy:                                               0.0269674671
-    63 Broy./Diag. 0.20E+00   11.5     0.00490600      -183.3816082805  1.08E-02
-  Decoupling Energy:                                               0.0269584885
-    64 Broy./Diag. 0.20E+00   11.5     0.00697594      -183.3936049586 -1.20E-02
-  Decoupling Energy:                                               0.0269593302
-    65 Broy./Diag. 0.20E+00   11.5     0.00294813      -183.4251202383 -3.15E-02
-  Decoupling Energy:                                               0.0269614789
-    66 Broy./Diag. 0.20E+00   11.5     0.00563739      -183.4227743844  2.35E-03
-  Decoupling Energy:                                               0.0269628243
-    67 Broy./Diag. 0.20E+00   11.4     0.01214590      -183.3985250469  2.42E-02
-  Decoupling Energy:                                               0.0269607161
-    68 Broy./Diag. 0.20E+00   11.4     0.00967232      -183.3731740505  2.54E-02
-  Decoupling Energy:                                               0.0269596288
-    69 Broy./Diag. 0.20E+00   11.5     0.00483515      -183.3641318039  9.04E-03
-  Decoupling Energy:                                               0.0269569964
-    70 Broy./Diag. 0.20E+00   11.2     0.00785729      -183.3712634765 -7.13E-03
-  Decoupling Energy:                                               0.0269554263
-    71 Broy./Diag. 0.20E+00   10.9     0.01158696      -183.4039914379 -3.27E-02
-  Decoupling Energy:                                               0.0269541909
-    72 Broy./Diag. 0.20E+00   10.9     0.01075089      -183.4334087558 -2.94E-02
-  Decoupling Energy:                                               0.0269565632
-    73 Broy./Diag. 0.20E+00   10.8     0.00484951      -183.4494386181 -1.60E-02
-  Decoupling Energy:                                               0.0269573743
-    74 Broy./Diag. 0.20E+00   10.9     0.00290965      -183.4478081138  1.63E-03
-  Decoupling Energy:                                               0.0269602373
-    75 Broy./Diag. 0.20E+00   10.9     0.00160278      -183.4432631632  4.54E-03
-  Decoupling Energy:                                               0.0269638097
-    76 Broy./Diag. 0.20E+00   11.1     0.00558013      -183.4260776279  1.72E-02
-  Decoupling Energy:                                               0.0269626004
-    77 Broy./Diag. 0.20E+00   11.5     0.00119275      -183.4105664216  1.55E-02
-  Decoupling Energy:                                               0.0269624799
-    78 Broy./Diag. 0.20E+00   11.5     0.00202325      -183.4140736400 -3.51E-03
-  Decoupling Energy:                                               0.0269605211
-    79 Broy./Diag. 0.20E+00   11.1     0.00443421      -183.4103390047  3.73E-03
-  Decoupling Energy:                                               0.0269571405
-    80 Broy./Diag. 0.20E+00   10.7     0.00174431      -183.4083894497  1.95E-03
-  Decoupling Energy:                                               0.0269549485
-    81 Broy./Diag. 0.20E+00   11.0     0.00047762      -183.4156318719 -7.24E-03
-  Decoupling Energy:                                               0.0269561776
-    82 Broy./Diag. 0.20E+00   10.9     0.00372237      -183.4165999347 -9.68E-04
-  Decoupling Energy:                                               0.0269552990
-    83 Broy./Diag. 0.20E+00   10.7     0.00064633      -183.4078010862  8.80E-03
-  Decoupling Energy:                                               0.0269542217
-    84 Broy./Diag. 0.20E+00   10.5     0.00380600      -183.4133654166 -5.56E-03
-  Decoupling Energy:                                               0.0269557214
-    85 Broy./Diag. 0.20E+00   10.3     0.00093322      -183.4233010688 -9.94E-03
-  Decoupling Energy:                                               0.0269568712
-    86 Broy./Diag. 0.20E+00   10.4     0.00140299      -183.4193033344  4.00E-03
-  Decoupling Energy:                                               0.0269570070
-    87 Broy./Diag. 0.20E+00   10.4     0.00116564      -183.4134712473  5.83E-03
-  Decoupling Energy:                                               0.0269566019
-    88 Broy./Diag. 0.20E+00   10.4     0.00115632      -183.4145962819 -1.13E-03
-  Decoupling Energy:                                               0.0269576123
-    89 Broy./Diag. 0.20E+00   10.2     0.00036582      -183.4198847101 -5.29E-03
-  Decoupling Energy:                                               0.0269579532
-    90 Broy./Diag. 0.20E+00   10.1     0.00108473      -183.4172732520  2.61E-03
-  Decoupling Energy:                                               0.0269578665
-    91 Broy./Diag. 0.20E+00   10.0     0.00093721      -183.4141803867  3.09E-03
-  Decoupling Energy:                                               0.0269571033
-    92 Broy./Diag. 0.20E+00   10.0     0.00097828      -183.4143760707 -1.96E-04
-  Decoupling Energy:                                               0.0269574611
-    93 Broy./Diag. 0.20E+00    9.7     0.00037782      -183.4184796996 -4.10E-03
-  Decoupling Energy:                                               0.0269582758
-    94 Broy./Diag. 0.20E+00    9.7     0.00133587      -183.4170910971  1.39E-03
-  Decoupling Energy:                                               0.0269582915
-    95 Broy./Diag. 0.20E+00    9.7     0.00138224      -183.4121029178  4.99E-03
-  Decoupling Energy:                                               0.0269578552
-    96 Broy./Diag. 0.20E+00    9.7     0.00057310      -183.4100558627  2.05E-03
-  Decoupling Energy:                                               0.0269580528
-    97 Broy./Diag. 0.20E+00    9.5     0.00114548      -183.4097900335  2.66E-04
-  Decoupling Energy:                                               0.0269578982
-    98 Broy./Diag. 0.20E+00    9.7     0.00097873      -183.4073931601  2.40E-03
-  Decoupling Energy:                                               0.0269579279
-    99 Broy./Diag. 0.20E+00    9.7     0.00111205      -183.4058652193  1.53E-03
-  Decoupling Energy:                                               0.0269576058
-   100 Broy./Diag. 0.20E+00    9.8     0.00047730      -183.4044691832  1.40E-03
+     1 NoMix/Diag. 0.20E+00  114.0     0.62666387      -182.5439706994 -1.83E+02
+  Decoupling Energy:                                               0.0279581225
+     2 Broy./Diag. 0.20E+00   36.8     0.10928625      -168.1530140962  1.44E+01
+  Decoupling Energy:                                               0.0274142818
+     3 Broy./Diag. 0.20E+00   35.7     0.48313956      -177.1021169912 -8.95E+00
+  Decoupling Energy:                                               0.0275685116
+     4 Broy./Diag. 0.20E+00   33.8     0.06387643      -184.4000205907 -7.30E+00
+  Decoupling Energy:                                               0.0276635397
+     5 Broy./Diag. 0.20E+00   34.3     0.02979846      -180.9586289279  3.44E+00
+  Decoupling Energy:                                               0.0275421489
+     6 Broy./Diag. 0.20E+00   34.4     0.41074498      -178.4417258067  2.52E+00
+  Decoupling Energy:                                               0.0273455851
+     7 Broy./Diag. 0.20E+00   46.3     0.08827534      -178.4136540723  2.81E-02
+  Decoupling Energy:                                               0.0273503442
+     8 Broy./Diag. 0.20E+00   35.2     0.02960767      -180.5619540733 -2.15E+00
+  Decoupling Energy:                                               0.0272287198
+     9 Broy./Diag. 0.20E+00   34.0     0.03939549      -182.3304125350 -1.77E+00
+  Decoupling Energy:                                               0.0271312688
+    10 Broy./Diag. 0.20E+00   34.9     0.03472876      -184.2094155398 -1.88E+00
+  Decoupling Energy:                                               0.0270325648
+    11 Broy./Diag. 0.20E+00   35.4     0.06162546      -184.6163227346 -4.07E-01
+  Decoupling Energy:                                               0.0270018858
+    12 Broy./Diag. 0.20E+00   34.3     0.07364052      -184.7123042097 -9.60E-02
+  Decoupling Energy:                                               0.0270285709
+    13 Broy./Diag. 0.20E+00   36.7     0.02165541      -184.1476257726  5.65E-01
+  Decoupling Energy:                                               0.0270070745
+    14 Broy./Diag. 0.20E+00   43.1     0.02995179      -183.2305486747  9.17E-01
+  Decoupling Energy:                                               0.0269897265
+    15 Broy./Diag. 0.20E+00   35.7     0.05912980      -183.2378215283 -7.27E-03
+  Decoupling Energy:                                               0.0269963047
+    16 Broy./Diag. 0.20E+00   37.2     0.05770273      -183.5356682063 -2.98E-01
+  Decoupling Energy:                                               0.0269846339
+    17 Broy./Diag. 0.20E+00   33.8     0.06037167      -183.6227409184 -8.71E-02
+  Decoupling Energy:                                               0.0269887556
+    18 Broy./Diag. 0.20E+00   39.3     0.04269491      -183.7302459998 -1.08E-01
+  Decoupling Energy:                                               0.0269965259
+    19 Broy./Diag. 0.20E+00   34.1     0.02340897      -183.7616917674 -3.14E-02
+  Decoupling Energy:                                               0.0269896074
+    20 Broy./Diag. 0.20E+00   35.4     0.01953516      -183.8232318592 -6.15E-02
+  Decoupling Energy:                                               0.0269927440
+    21 Broy./Diag. 0.20E+00   35.7     0.00864102      -183.8074075704  1.58E-02
+  Decoupling Energy:                                               0.0269496739
+    22 Broy./Diag. 0.20E+00   34.3     0.01634971      -183.6170755921  1.90E-01
+  Decoupling Energy:                                               0.0269816162
+    23 Broy./Diag. 0.20E+00   34.5     0.00389177      -183.5335278653  8.35E-02
+  Decoupling Energy:                                               0.0270652390
+    24 Broy./Diag. 0.20E+00   34.2     0.05352618      -183.4549661921  7.86E-02
+  Decoupling Energy:                                               0.0271197188
+    25 Broy./Diag. 0.20E+00   40.2     0.10969103      -183.3274493333  1.28E-01
+  Decoupling Energy:                                               0.0270667642
+    26 Broy./Diag. 0.20E+00   36.4     0.05974935      -183.1847573487  1.43E-01
+  Decoupling Energy:                                               0.0270231319
+    27 Broy./Diag. 0.20E+00   34.5     0.01769523      -183.1630424237  2.17E-02
+  Decoupling Energy:                                               0.0269994012
+    28 Broy./Diag. 0.20E+00   34.7     0.00968919      -183.2261800196 -6.31E-02
+  Decoupling Energy:                                               0.0269831336
+    29 Broy./Diag. 0.20E+00   34.1     0.01972787      -183.3240972773 -9.79E-02
+  Decoupling Energy:                                               0.0269857228
+    30 Broy./Diag. 0.20E+00   49.1     0.01000002      -183.3939568878 -6.99E-02
+  Decoupling Energy:                                               0.0270011654
+    31 Broy./Diag. 0.20E+00   35.1     0.01991618      -183.3728274880  2.11E-02
+  Decoupling Energy:                                               0.0269872836
+    32 Broy./Diag. 0.20E+00   33.7     0.00908301      -183.3144480227  5.84E-02
+  Decoupling Energy:                                               0.0269675635
+    33 Broy./Diag. 0.20E+00   34.5     0.00383267      -183.3420618921 -2.76E-02
+  Decoupling Energy:                                               0.0269558013
+    34 Broy./Diag. 0.20E+00   36.9     0.00124135      -183.3769017061 -3.48E-02
+  Decoupling Energy:                                               0.0269480408
+    35 Broy./Diag. 0.20E+00   41.3     0.00461221      -183.3867247769 -9.82E-03
+  Decoupling Energy:                                               0.0269504545
+    36 Broy./Diag. 0.20E+00   44.2     0.00199610      -183.3949419941 -8.22E-03
+  Decoupling Energy:                                               0.0269538022
+    37 Broy./Diag. 0.20E+00   36.3     0.00535135      -183.3926599373  2.28E-03
+  Decoupling Energy:                                               0.0269503637
+    38 Broy./Diag. 0.20E+00   34.7     0.00164111      -183.3761432838  1.65E-02
+  Decoupling Energy:                                               0.0269542444
+    39 Broy./Diag. 0.20E+00   34.7     0.00602447      -183.3733434583  2.80E-03
+  Decoupling Energy:                                               0.0269549155
+    40 Broy./Diag. 0.20E+00   34.6     0.00653549      -183.3588013362  1.45E-02
+  Decoupling Energy:                                               0.0269509445
+    41 Broy./Diag. 0.20E+00   34.0     0.00321755      -183.3525916936  6.21E-03
+  Decoupling Energy:                                               0.0269504479
+    42 Broy./Diag. 0.20E+00   33.9     0.00354884      -183.3553074982 -2.72E-03
+  Decoupling Energy:                                               0.0269477135
+    43 Broy./Diag. 0.20E+00   34.0     0.00101068      -183.3510895858  4.22E-03
+  Decoupling Energy:                                               0.0269492141
+    44 Broy./Diag. 0.20E+00   33.7     0.00153688      -183.3535185262 -2.43E-03
+  Decoupling Energy:                                               0.0269515883
+    45 Broy./Diag. 0.20E+00   34.3     0.00323572      -183.3547544195 -1.24E-03
+  Decoupling Energy:                                               0.0269541289
+    46 Broy./Diag. 0.20E+00   37.3     0.00274241      -183.3628689000 -8.11E-03
+  Decoupling Energy:                                               0.0269531579
+    47 Broy./Diag. 0.20E+00   33.8     0.01555310      -183.3679121851 -5.04E-03
+  Decoupling Energy:                                               0.0269482529
+    48 Broy./Diag. 0.20E+00   34.0     0.01059615      -183.4142140047 -4.63E-02
+  Decoupling Energy:                                               0.0269480655
+    49 Broy./Diag. 0.20E+00   33.8     0.00825736      -183.4407126913 -2.65E-02
+  Decoupling Energy:                                               0.0269500713
+    50 Broy./Diag. 0.20E+00   33.7     0.00636367      -183.4489849631 -8.27E-03
+  Decoupling Energy:                                               0.0269494977
+    51 Broy./Diag. 0.20E+00   34.2     0.01022145      -183.4578063697 -8.82E-03
+  Decoupling Energy:                                               0.0269460213
+    52 Broy./Diag. 0.20E+00   33.7     0.01732915      -183.4837540435 -2.59E-02
+  Decoupling Energy:                                               0.0269469966
+    53 Broy./Diag. 0.20E+00   34.5     0.00957889      -183.5213360642 -3.76E-02
+  Decoupling Energy:                                               0.0269448192
+    54 Broy./Diag. 0.20E+00   35.1     0.01885612      -183.5388460401 -1.75E-02
+  Decoupling Energy:                                               0.0269519045
+    55 Broy./Diag. 0.20E+00   33.4     0.00438682      -183.5632619968 -2.44E-02
+  Decoupling Energy:                                               0.0269647238
+    56 Broy./Diag. 0.20E+00   34.2     0.01342645      -183.5284273259  3.48E-02
+  Decoupling Energy:                                               0.0269734029
+    57 Broy./Diag. 0.20E+00   35.6     0.02746117      -183.4598144487  6.86E-02
+  Decoupling Energy:                                               0.0269693189
+    58 Broy./Diag. 0.20E+00   33.8     0.02136726      -183.3998757016  5.99E-02
+  Decoupling Energy:                                               0.0269616746
+    59 Broy./Diag. 0.20E+00   33.8     0.00832112      -183.3877597761  1.21E-02
+  Decoupling Energy:                                               0.0269527489
+    60 Broy./Diag. 0.20E+00   33.9     0.00781566      -183.4142779155 -2.65E-02
+  Decoupling Energy:                                               0.0269535053
+    61 Broy./Diag. 0.20E+00   34.0     0.00574349      -183.4565538778 -4.23E-02
+  Decoupling Energy:                                               0.0269533820
+    62 Broy./Diag. 0.20E+00   35.5     0.00590424      -183.4696647465 -1.31E-02
+  Decoupling Energy:                                               0.0269549531
+    63 Broy./Diag. 0.20E+00   35.2     0.00486615      -183.4768666742 -7.20E-03
+  Decoupling Energy:                                               0.0269534191
+    64 Broy./Diag. 0.20E+00   34.6     0.00557426      -183.4842933592 -7.43E-03
+  Decoupling Energy:                                               0.0269511689
+    65 Broy./Diag. 0.20E+00   34.8     0.01173752      -183.5011617820 -1.69E-02
+  Decoupling Energy:                                               0.0269545261
+    66 Broy./Diag. 0.20E+00   34.3     0.00561169      -183.5221578830 -2.10E-02
+  Decoupling Energy:                                               0.0269649352
+    67 Broy./Diag. 0.20E+00   35.0     0.01435115      -183.5046159813  1.75E-02
+  Decoupling Energy:                                               0.0269592056
+    68 Broy./Diag. 0.20E+00   41.4     0.00231743      -183.4615761303  4.30E-02
+  Decoupling Energy:                                               0.0269579858
+    69 Broy./Diag. 0.20E+00   34.3     0.00286934      -183.4725195455 -1.09E-02
+  Decoupling Energy:                                               0.0269603978
+    70 Broy./Diag. 0.20E+00   34.5     0.01184991      -183.4664846362  6.03E-03
+  Decoupling Energy:                                               0.0269601109
+    71 Broy./Diag. 0.20E+00   34.1     0.01423848      -183.4365988571  2.99E-02
+  Decoupling Energy:                                               0.0269578647
+    72 Broy./Diag. 0.20E+00   33.9     0.00849763      -183.4132204199  2.34E-02
+  Decoupling Energy:                                               0.0269584394
+    73 Broy./Diag. 0.20E+00   34.2     0.00568709      -183.4041510620  9.07E-03
+  Decoupling Energy:                                               0.0269592908
+    74 Broy./Diag. 0.20E+00   34.0     0.00945497      -183.3939730599  1.02E-02
+  Decoupling Energy:                                               0.0269596364
+    75 Broy./Diag. 0.20E+00   33.5     0.01131911      -183.3726986361  2.13E-02
+  Decoupling Energy:                                               0.0269599186
+    76 Broy./Diag. 0.20E+00   38.0     0.01372725      -183.3484314845  2.43E-02
+  Decoupling Energy:                                               0.0269578344
+    77 Broy./Diag. 0.20E+00   34.7     0.01312991      -183.3232324314  2.52E-02
+  Decoupling Energy:                                               0.0269594129
+    78 Broy./Diag. 0.20E+00   34.8     0.01339874      -183.2992963116  2.39E-02
+  Decoupling Energy:                                               0.0269597027
+    79 Broy./Diag. 0.20E+00   36.9     0.01935880      -183.2689572643  3.03E-02
+  Decoupling Energy:                                               0.0269600488
+    80 Broy./Diag. 0.20E+00   34.0     0.02289125      -183.2241280017  4.48E-02
+  Decoupling Energy:                                               0.0269607990
+    81 Broy./Diag. 0.20E+00   33.6     0.02664084      -183.1693801578  5.47E-02
+  Decoupling Energy:                                               0.0269546886
+    82 Broy./Diag. 0.20E+00   34.1     0.02147741      -183.1125712663  5.68E-02
+  Decoupling Energy:                                               0.0269614845
+    83 Broy./Diag. 0.20E+00   39.7     0.01758967      -183.0642085478  4.84E-02
+  Decoupling Energy:                                               0.0269584418
+    84 Broy./Diag. 0.20E+00   33.9     0.02507030      -183.0092834022  5.49E-02
+  Decoupling Energy:                                               0.0269582155
+    85 Broy./Diag. 0.20E+00   33.8     0.02001902      -182.9365728800  7.27E-02
+  Decoupling Energy:                                               0.0269607542
+    86 Broy./Diag. 0.20E+00   34.6     0.01800190      -182.8687558340  6.78E-02
+  Decoupling Energy:                                               0.0269409251
+    87 Broy./Diag. 0.20E+00   34.9     0.00805456      -182.8348228181  3.39E-02
+  Decoupling Energy:                                               0.0269121349
+    88 Broy./Diag. 0.20E+00   37.7     0.06052358      -182.9561428589 -1.21E-01
+  Decoupling Energy:                                               0.0269062149
+    89 Broy./Diag. 0.20E+00   34.8     0.08469317      -183.2541602669 -2.98E-01
+  Decoupling Energy:                                               0.0269175396
+    90 Broy./Diag. 0.20E+00   36.0     0.07324190      -183.4801047858 -2.26E-01
+  Decoupling Energy:                                               0.0269384113
+    91 Broy./Diag. 0.20E+00   38.4     0.03183300      -183.5575201109 -7.74E-02
+  Decoupling Energy:                                               0.0269442802
+    92 Broy./Diag. 0.20E+00   36.4     0.02137612      -183.5330317264  2.45E-02
+  Decoupling Energy:                                               0.0269443540
+    93 Broy./Diag. 0.20E+00   36.0     0.02493655      -183.5481760228 -1.51E-02
+  Decoupling Energy:                                               0.0269455796
+    94 Broy./Diag. 0.20E+00   35.3     0.02168601      -183.5892205914 -4.10E-02
+  Decoupling Energy:                                               0.0269483396
+    95 Broy./Diag. 0.20E+00   34.8     0.01105416      -183.6120669737 -2.28E-02
+  Decoupling Energy:                                               0.0269491471
+    96 Broy./Diag. 0.20E+00   37.8     0.00273766      -183.6055187924  6.55E-03
+  Decoupling Energy:                                               0.0269508456
+    97 Broy./Diag. 0.20E+00   35.9     0.00255411      -183.5829484545  2.26E-02
+  Decoupling Energy:                                               0.0269528955
+    98 Broy./Diag. 0.20E+00   40.4     0.00328337      -183.5823743367  5.74E-04
+  Decoupling Energy:                                               0.0269540191
+    99 Broy./Diag. 0.20E+00   35.8     0.00272862      -183.6073738816 -2.50E-02
+  Decoupling Energy:                                               0.0269726623
+   100 Broy./Diag. 0.20E+00   34.6     0.04245109      -183.5869031547  2.05E-02
 
   Leaving inner SCF loop after reaching   100 steps.
 
@@ -2046,12 +2044,12 @@
 
   Overlap energy of the core charge distribution:               0.00000947832155
   Self energy of the core charge distribution:               -387.84330297109625
-  Core Hamiltonian energy:                                    118.27225381056462
-  Hartree energy:                                             134.78602825681361
-  Exchange-correlation energy:                                -39.39717292260443
-  Hartree-Fock Exchange energy:                                -9.22228483519883
+  Core Hamiltonian energy:                                    118.05778119561137
+  Hartree energy:                                             134.81867023008846
+  Exchange-correlation energy:                                -39.40446037215884
+  Hartree-Fock Exchange energy:                                -9.21560071545654
 
-  Total energy:                                              -183.40446918319972
+  Total energy:                                              -183.58690315469025
 
  *******************************************************************************
  *   ___                                                                       *

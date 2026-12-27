@@ -18,28 +18,26 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-26 17:37:13.865
- ***** ** ***  *** **   PROGRAM STARTED ON                                <node>
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-27 12:23:12.779
+ ***** ** ***  *** **   PROGRAM STARTED ON                              <node>
  **    ****   ******    PROGRAM STARTED BY                              <user>
- ***** **    ** ** **   PROGRAM PROCESS ID                               4086643
+ ***** **    ** ** **   PROGRAM PROCESS ID                               2785301
   **** **  *******  **  PROGRAM STARTED IN <path>
-                                           /80_broyden_copper_q19/final/m0/CuNH3
-                                           4
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
- CP2K| source code revision number:                                   2688309a6d
+ CP2K| source code revision number:                                   9db05bb9ed
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-26 15:49:03
- CP2K| Program compiled on                                                <node>
+ CP2K| Program compiled at                                   2026-12-27 11:36:23
+ CP2K| Program compiled on                                                      
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
- CP2K| Program compiled in                              <path>
+ CP2K| Program compiled in                            <path>
  CP2K| Program executable     <path>
- CP2K|                        opper_q19/runtime_m0/cp2k.psmp
+ CP2K|                        <path>
  CP2K| Data directory path    <path>
- CP2K|                        ment_branch/source/data
+ CP2K|                        <path>
  CP2K| Input file name                                                   run.inp
 
  GLOBAL| Force Environment number                                              1
@@ -66,17 +64,17 @@
  GLOBAL| Number of threads for this process                                    8
  GLOBAL| This output is from process                                           0
  GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                       512M
- GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+ GLOBAL| CPU model name                          AMD EPYC 7763 64-Core Processor
 
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
- MEMORY| MemTotal            791030252     791030252     791030252     791030252
- MEMORY| MemFree             580665984     580665984     580665984     580665984
+ MEMORY| MemTotal            263881348     263881348     263881348     263881348
+ MEMORY| MemFree             161272472     161272472     161272724     161272661
  MEMORY| Buffers                     0             0             0             0
- MEMORY| Cached                1499428       1499428       1499428       1499428
- MEMORY| Slab                  2318956       2318956       2318956       2318956
- MEMORY| SReclaimable           898040        898040        898040        898040
- MEMORY| MemLikelyFree       576799000     576799000     576799000     576799000
+ MEMORY| Cached                4552016       4552016       4552016       4552016
+ MEMORY| Slab                  1541656       1541656       1541656       1541656
+ MEMORY| SReclaimable           526860        526860        526860        526860
+ MEMORY| MemLikelyFree       161412784     161412784     161413036     161412973
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -1118,7 +1116,7 @@
 
  Energy components [Hartree]           Total Energy ::          -48.209184373930
                                         Band Energy ::           -3.886227420515
-                                     Kinetic Energy ::           68.283491270946
+                                     Kinetic Energy ::           68.283491270947
                                    Potential Energy ::         -116.492675644877
                                       Virial (-V/T) ::            1.706015223836
                                         Core Energy ::          -87.537989660245
@@ -1158,18 +1156,18 @@
                           4        0.406158E-03                  -9.546923078177
                           5        0.292080E-05                  -9.546923124546
                           6        0.137097E-05                  -9.546923124548
-                          7        0.361690E-08                  -9.546923124548
+                          7        0.361704E-08                  -9.546923124548
 
  Energy components [Hartree]           Total Energy ::           -9.546923124548
                                         Band Energy ::           -2.056951815210
-                                     Kinetic Energy ::            6.745330476959
+                                     Kinetic Energy ::            6.745330476958
                                    Potential Energy ::          -16.292253601507
                                       Virial (-V/T) ::            2.415338085682
                                         Core Energy ::          -15.542296840656
                                           XC Energy ::           -2.162969806252
-                                     Coulomb Energy ::            8.158343522360
-                       Total Pseudopotential Energy ::          -22.324929119248
-                       Local Pseudopotential Energy ::          -23.268200851558
+                                     Coulomb Energy ::            8.158343522359
+                       Total Pseudopotential Energy ::          -22.324929119247
+                       Local Pseudopotential Energy ::          -23.268200851557
                     Nonlocal Pseudopotential Energy ::            0.943271732310
                                         Confinement ::            0.373018016331
 
@@ -1198,7 +1196,7 @@
                           1        0.390746E-02                  -0.423900615919
                           2        0.337661E-03                  -0.423911792000
                           3        0.312354E-04                  -0.423911937412
-                          4        0.663190E-08                  -0.423911938253
+                          4        0.663189E-08                  -0.423911938253
 
  Energy components [Hartree]           Total Energy ::           -0.423911938253
                                         Band Energy ::           -0.195632195756
@@ -1259,7 +1257,7 @@
  AUTO_RI| RI basis from the natural orbitals of the density matrix
  
  AUTO_RI| Number of automatic RI functions for χ, ε, W:                      975
- AUTO_RI| Total RI basis optimization time:                                0.4 s
+ AUTO_RI| Total RI basis optimization time:                                0.8 s
  RI-RS basis radii (Å):
      Kind  Elem     r_AO (Å)     r_RI (Å)
         1    Cu       10.0877        7.1331
@@ -1274,21 +1272,21 @@
  Minimum number of atoms in cluster for grid optimization (H):                 2
  Maximum number of atoms in cluster for grid optimization (N):                 6
  RI-RS grid maximum evaluations (MAX_ITER):                                  200
- RI-RS grid initial normalized error                          1.132664912190E-02
+ RI-RS grid initial normalized error                          1.132664912182E-02
  
- RI-RS grid eval   1 / 200,   3C error: 1.1E-02          Execution time    0.0 s
- RI-RS grid eval   3 / 200,   3C error: 9.5E-03          Execution time    0.0 s
- RI-RS grid eval  10 / 200,   3C error: 1.2E-03          Execution time    0.0 s
- RI-RS grid eval  30 / 200,   3C error: 3.1E-05          Execution time    0.0 s
- RI-RS grid eval 100 / 200,   3C error: 3.9E-06          Execution time    0.0 s
- RI-RS grid eval 200 / 200,   3C error: 1.8E-06          Execution time    0.0 s
+ RI-RS grid eval   1 / 200,   3C error: 1.1E-02          Execution time    0.1 s
+ RI-RS grid eval   3 / 200,   3C error: 9.5E-03          Execution time    0.1 s
+ RI-RS grid eval  10 / 200,   3C error: 1.2E-03          Execution time    0.1 s
+ RI-RS grid eval  30 / 200,   3C error: 2.9E-05          Execution time    0.1 s
+ RI-RS grid eval 100 / 200,   3C error: 4.0E-06          Execution time    0.1 s
+ RI-RS grid eval 200 / 200,   3C error: 1.9E-06          Execution time    0.1 s
  
- Normalized 3C error:                                                    1.8E-06
- Maximum absolute 3C error:                                              1.0E-02
+ Normalized 3C error:                                                    1.9E-06
+ Maximum absolute 3C error:                                              1.1E-02
  
  Total grid points used for RI-RS:                                          2275
  
- RI-RS grid optimization completed,                      Execution time    6.6 s
+ RI-RS grid optimization completed,                      Execution time   12.3 s
  
  RI-RS grid row-blocks of ϕ_μ(r_l)                                            85
  RI-RS grid points per block (max)                                            32
@@ -1305,157 +1303,145 @@
  Z_lP fit on all grid points: number of grid points                         2275
  Z_lP fit on all grid points: D_ll' (distributed)                        0.04 GB
 
- Computed Z_lP (all MPI ranks) for all atoms,            Execution time    0.7 s
+ Computed Z_lP (all MPI ranks) for all atoms,            Execution time    1.9 s
 
- Built RI-RS representation,                             Execution time    7.9 s
+ Built RI-RS representation,                             Execution time   16.9 s
  RI-RS HFX: radius of the truncated Coulomb RI metric (Å)                  3.000
  RI-RS HFX: RI-RS grid points                                               2275
  RI-RS HFX: RI basis functions                                               975
  RI-RS HFX: grid panels                                                        1
- RI-RS HFX: set-up of the geometry,                      Execution time    8.6 s
+ RI-RS HFX: set-up of the geometry,                      Execution time   20.3 s
  
  RI-RS HFX: first exchange build,                        Execution time    0.1 s
  RI-RS HFX: panels Z_p Ṽ Zᵀ kept for the SCF                          0 of     1
  RI-RS HFX: memory of the kept panels per MPI process (GB)                 0.000
-     1 NoMix/Diag. 0.20E+00   14.3     0.62070294       -92.8500757014 -9.29E+01
-  Decoupling Energy:                                               0.1014072137
-     2 Broy./Diag. 0.20E+00    9.1     0.10844228       -83.1297465647  9.72E+00
-  Decoupling Energy:                                               0.1008049728
-     3 Broy./Diag. 0.20E+00    9.0     0.46929916       -89.6813315426 -6.55E+00
-  Decoupling Energy:                                               0.1010852233
-     4 Broy./Diag. 0.20E+00    8.9     0.12351009       -93.3137001612 -3.63E+00
-  Decoupling Energy:                                               0.1011137570
-     5 Broy./Diag. 0.20E+00    8.8     0.03518819       -89.6827228774  3.63E+00
-  Decoupling Energy:                                               0.1008854573
-     6 Broy./Diag. 0.20E+00    9.1     0.14426657       -87.8271844831  1.86E+00
-  Decoupling Energy:                                               0.1005722759
-     7 Broy./Diag. 0.20E+00    9.2     0.16183569       -89.1368506066 -1.31E+00
-  Decoupling Energy:                                               0.1005151345
-     8 Broy./Diag. 0.20E+00    9.3     0.16215571       -93.6129142303 -4.48E+00
-  Decoupling Energy:                                               0.1004909522
-     9 Broy./Diag. 0.20E+00    9.3     0.03991265       -95.1349363435 -1.52E+00
-  Decoupling Energy:                                               0.1004976505
-    10 Broy./Diag. 0.20E+00    9.3     0.01959885       -94.9115803153  2.23E-01
-  Decoupling Energy:                                               0.1004695753
-    11 Broy./Diag. 0.20E+00    9.3     0.01669565       -94.5530425965  3.59E-01
-  Decoupling Energy:                                               0.1004238060
-    12 Broy./Diag. 0.20E+00    9.3     0.01761077       -94.2889557349  2.64E-01
-  Decoupling Energy:                                               0.1003967288
-    13 Broy./Diag. 0.20E+00    9.3     0.00894892       -94.5959325896 -3.07E-01
-  Decoupling Energy:                                               0.1003504479
-    14 Broy./Diag. 0.20E+00    9.3     0.00969325       -94.6380314463 -4.21E-02
-  Decoupling Energy:                                               0.1003132188
-    15 Broy./Diag. 0.20E+00    9.2     0.00574850       -94.6021695082  3.59E-02
-  Decoupling Energy:                                               0.1003290557
-    16 Broy./Diag. 0.20E+00    9.3     0.00391878       -94.7770280050 -1.75E-01
-  Decoupling Energy:                                               0.1003458318
-    17 Broy./Diag. 0.20E+00    9.3     0.00254046       -94.8197616453 -4.27E-02
-  Decoupling Energy:                                               0.1003504692
-    18 Broy./Diag. 0.20E+00    9.3     0.00277527       -94.7138274990  1.06E-01
-  Decoupling Energy:                                               0.1003459190
-    19 Broy./Diag. 0.20E+00    9.3     0.00069562       -94.6855736502  2.83E-02
-  Decoupling Energy:                                               0.1003464520
-    20 Broy./Diag. 0.20E+00    9.3     0.00039400       -94.6990441507 -1.35E-02
-  Decoupling Energy:                                               0.1003427239
-    21 Broy./Diag. 0.20E+00    9.2     0.00072702       -94.7017630790 -2.72E-03
-  Decoupling Energy:                                               0.1003406816
-    22 Broy./Diag. 0.20E+00    9.2     0.00023908       -94.7122387475 -1.05E-02
-  Decoupling Energy:                                               0.1003379644
-    23 Broy./Diag. 0.20E+00    9.1     0.00033411       -94.7132555803 -1.02E-03
-  Decoupling Energy:                                               0.1003315269
-    24 Broy./Diag. 0.20E+00    9.0     0.00091510       -94.7225341800 -9.28E-03
-  Decoupling Energy:                                               0.1003300419
-    25 Broy./Diag. 0.20E+00    9.0     0.00035454       -94.7356635528 -1.31E-02
-  Decoupling Energy:                                               0.1003303312
-    26 Broy./Diag. 0.20E+00    9.0     0.00032249       -94.7302824639  5.38E-03
-  Decoupling Energy:                                               0.1003297746
-    27 Broy./Diag. 0.20E+00    9.1     0.00014665       -94.7267677714  3.51E-03
-  Decoupling Energy:                                               0.1003300178
-    28 Broy./Diag. 0.20E+00    9.0     0.00008922       -94.7306029346 -3.84E-03
-  Decoupling Energy:                                               0.1003316703
-    29 Broy./Diag. 0.20E+00    9.0     0.00019160       -94.7269151972  3.69E-03
-  Decoupling Energy:                                               0.1003316160
-    30 Broy./Diag. 0.20E+00    9.0     0.00002283       -94.7220725686  4.84E-03
-  Decoupling Energy:                                               0.1003318261
-    31 Broy./Diag. 0.20E+00    9.0     0.00018374       -94.7258556957 -3.78E-03
-  Decoupling Energy:                                               0.1003328304
-    32 Broy./Diag. 0.20E+00    9.0     0.00017018       -94.7272613801 -1.41E-03
-  Decoupling Energy:                                               0.1003328485
-    33 Broy./Diag. 0.20E+00    9.0     0.00003992       -94.7234560950  3.81E-03
-  Decoupling Energy:                                               0.1003329898
-    34 Broy./Diag. 0.20E+00    9.2     0.00007604       -94.7253562810 -1.90E-03
-  Decoupling Energy:                                               0.1003321751
-    35 Broy./Diag. 0.20E+00    9.2     0.00009694       -94.7267387346 -1.38E-03
-  Decoupling Energy:                                               0.1003314368
-    36 Broy./Diag. 0.20E+00    9.0     0.00006533       -94.7300976819 -3.36E-03
-  Decoupling Energy:                                               0.1003310935
-    37 Broy./Diag. 0.20E+00    8.8     0.00006850       -94.7310330524 -9.35E-04
-  Decoupling Energy:                                               0.1003309847
-    38 Broy./Diag. 0.20E+00    8.8     0.00001924       -94.7300093944  1.02E-03
-  Decoupling Energy:                                               0.1003309135
-    39 Broy./Diag. 0.20E+00    8.7     0.00004087       -94.7304577084 -4.48E-04
-  Decoupling Energy:                                               0.1003309112
-    40 Broy./Diag. 0.20E+00    8.6     0.00002586       -94.7302624568  1.95E-04
-  Decoupling Energy:                                               0.1003309485
-    41 Broy./Diag. 0.20E+00    8.7     0.00001406       -94.7297565368  5.06E-04
-  Decoupling Energy:                                               0.1003309305
-    42 Broy./Diag. 0.20E+00    8.6     0.00001367       -94.7304324938 -6.76E-04
-  Decoupling Energy:                                               0.1003308907
-    43 Broy./Diag. 0.20E+00    8.5     0.00001141       -94.7306117059 -1.79E-04
-  Decoupling Energy:                                               0.1003308199
-    44 Broy./Diag. 0.20E+00    8.4     0.00001695       -94.7304984779  1.13E-04
-  Decoupling Energy:                                               0.1003308111
-    45 Broy./Diag. 0.20E+00    8.3     0.00000411       -94.7305598103 -6.13E-05
-  Decoupling Energy:                                               0.1003308186
-    46 Broy./Diag. 0.20E+00    8.3     0.00001657       -94.7306103990 -5.06E-05
-  Decoupling Energy:                                               0.1003307773
-    47 Broy./Diag. 0.20E+00    8.3     0.00001667       -94.7307188359 -1.08E-04
-  Decoupling Energy:                                               0.1003307819
-    48 Broy./Diag. 0.20E+00    8.2     0.00000507       -94.7306812197  3.76E-05
-  Decoupling Energy:                                               0.1003307906
-    49 Broy./Diag. 0.20E+00    8.2     0.00000139       -94.7306094706  7.17E-05
-  Decoupling Energy:                                               0.1003308219
-    50 Broy./Diag. 0.20E+00    8.3     0.00000465       -94.7305981343  1.13E-05
-  Decoupling Energy:                                               0.1003308308
-    51 Broy./Diag. 0.20E+00    8.3     0.00000186       -94.7305845427  1.36E-05
-  Decoupling Energy:                                               0.1003308318
-    52 Broy./Diag. 0.20E+00    8.4     0.00000343       -94.7305616526  2.29E-05
-  Decoupling Energy:                                               0.1003308304
-    53 Broy./Diag. 0.20E+00    8.4     0.00000142       -94.7305879185 -2.63E-05
-  Decoupling Energy:                                               0.1003308164
-    54 Broy./Diag. 0.20E+00    8.5     0.00000201       -94.7305793595  8.56E-06
-  Decoupling Energy:                                               0.1003308108
-    55 Broy./Diag. 0.20E+00    8.4     0.00000136       -94.7305730353  6.32E-06
-  Decoupling Energy:                                               0.1003308103
-    56 Broy./Diag. 0.20E+00    8.4     0.00000170       -94.7305777207 -4.69E-06
-  Decoupling Energy:                                               0.1003308117
-    57 Broy./Diag. 0.20E+00    8.3     0.00000047       -94.7305757693  1.95E-06
-  Decoupling Energy:                                               0.1003308171
-    58 Broy./Diag. 0.20E+00    8.4     0.00000112       -94.7305661979  9.57E-06
-  Decoupling Energy:                                               0.1003308192
-    59 Broy./Diag. 0.20E+00    8.3     0.00000097       -94.7305540946  1.21E-05
-  Decoupling Energy:                                               0.1003308207
-    60 Broy./Diag. 0.20E+00    8.4     0.00000036       -94.7305506679  3.43E-06
-  Decoupling Energy:                                               0.1003308232
-    61 Broy./Diag. 0.20E+00    8.5     0.00000053       -94.7305526316 -1.96E-06
-  Decoupling Energy:                                               0.1003308232
-    62 Broy./Diag. 0.20E+00    8.5     0.00000044       -94.7305567544 -4.12E-06
-  Decoupling Energy:                                               0.1003308225
-    63 Broy./Diag. 0.20E+00    8.5     0.00000014       -94.7305571359 -3.82E-07
-  Decoupling Energy:                                               0.1003308227
-    64 Broy./Diag. 0.20E+00    8.4     0.00000049       -94.7305565404  5.96E-07
-  Decoupling Energy:                                               0.1003308228
-    65 Broy./Diag. 0.20E+00    8.2     0.00000072       -94.7305554271  1.11E-06
-  Decoupling Energy:                                               0.1003308231
-    66 Broy./Diag. 0.20E+00    8.2     0.00000024       -94.7305539530  1.47E-06
-  Decoupling Energy:                                               0.1003308231
-    67 Broy./Diag. 0.20E+00    8.1     0.00000021       -94.7305540052 -5.22E-08
-  Decoupling Energy:                                               0.1003308227
-    68 Broy./Diag. 0.20E+00    7.9     0.00000012       -94.7305546236 -6.18E-07
-  Decoupling Energy:                                               0.1003308225
-    69 Broy./Diag. 0.20E+00    7.8     0.00000010       -94.7305553675 -7.44E-07
+     1 NoMix/Diag. 0.20E+00   40.4     0.62058011       -92.8511831048 -9.29E+01
+  Decoupling Energy:                                               0.1014072071
+     2 Broy./Diag. 0.20E+00   32.8     0.10811017       -83.1305608248  9.72E+00
+  Decoupling Energy:                                               0.1008044328
+     3 Broy./Diag. 0.20E+00   33.8     0.46994528       -89.6866283356 -6.56E+00
+  Decoupling Energy:                                               0.1010852803
+     4 Broy./Diag. 0.20E+00   33.3     0.12355101       -93.3205773233 -3.63E+00
+  Decoupling Energy:                                               0.1011140947
+     5 Broy./Diag. 0.20E+00   33.7     0.03545856       -89.6829529249  3.64E+00
+  Decoupling Energy:                                               0.1008829433
+     6 Broy./Diag. 0.20E+00   38.1     0.14416246       -87.8330470277  1.85E+00
+  Decoupling Energy:                                               0.1005718200
+     7 Broy./Diag. 0.20E+00   33.8     0.16206344       -89.1508532063 -1.32E+00
+  Decoupling Energy:                                               0.1005150885
+     8 Broy./Diag. 0.20E+00   33.3     0.16246573       -93.6269155050 -4.48E+00
+  Decoupling Energy:                                               0.1004908042
+     9 Broy./Diag. 0.20E+00   41.0     0.04004908       -95.1469159529 -1.52E+00
+  Decoupling Energy:                                               0.1004975916
+    10 Broy./Diag. 0.20E+00   33.8     0.01936568       -94.9182874037  2.29E-01
+  Decoupling Energy:                                               0.1004694456
+    11 Broy./Diag. 0.20E+00   33.2     0.01697070       -94.5466111509  3.72E-01
+  Decoupling Energy:                                               0.1004234158
+    12 Broy./Diag. 0.20E+00   32.8     0.01774308       -94.2770563468  2.70E-01
+  Decoupling Energy:                                               0.1003971249
+    13 Broy./Diag. 0.20E+00   33.2     0.00909968       -94.5891108226 -3.12E-01
+  Decoupling Energy:                                               0.1003519164
+    14 Broy./Diag. 0.20E+00   33.4     0.00957255       -94.6330078088 -4.39E-02
+  Decoupling Energy:                                               0.1003123106
+    15 Broy./Diag. 0.20E+00   32.8     0.00603768       -94.5957413350  3.73E-02
+  Decoupling Energy:                                               0.1003281563
+    16 Broy./Diag. 0.20E+00   36.5     0.00403017       -94.7728877193 -1.77E-01
+  Decoupling Energy:                                               0.1003454594
+    17 Broy./Diag. 0.20E+00   33.0     0.00236112       -94.8211710717 -4.83E-02
+  Decoupling Energy:                                               0.1003504595
+    18 Broy./Diag. 0.20E+00   34.7     0.00282373       -94.7163598372  1.05E-01
+  Decoupling Energy:                                               0.1003457830
+    19 Broy./Diag. 0.20E+00   35.1     0.00070367       -94.6860136195  3.03E-02
+  Decoupling Energy:                                               0.1003462378
+    20 Broy./Diag. 0.20E+00   33.6     0.00039887       -94.7003723989 -1.44E-02
+  Decoupling Energy:                                               0.1003422638
+    21 Broy./Diag. 0.20E+00   33.1     0.00073729       -94.7039980869 -3.63E-03
+  Decoupling Energy:                                               0.1003388073
+    22 Broy./Diag. 0.20E+00   33.3     0.00029485       -94.7152364480 -1.12E-02
+  Decoupling Energy:                                               0.1003360194
+    23 Broy./Diag. 0.20E+00   36.4     0.00030763       -94.7168260489 -1.59E-03
+  Decoupling Energy:                                               0.1003304665
+    24 Broy./Diag. 0.20E+00   32.4     0.00087991       -94.7251225214 -8.30E-03
+  Decoupling Energy:                                               0.1003294414
+    25 Broy./Diag. 0.20E+00   32.7     0.00035597       -94.7357440323 -1.06E-02
+  Decoupling Energy:                                               0.1003297325
+    26 Broy./Diag. 0.20E+00   33.0     0.00028127       -94.7316287391  4.12E-03
+  Decoupling Energy:                                               0.1003294609
+    27 Broy./Diag. 0.20E+00   33.2     0.00009465       -94.7290757589  2.55E-03
+  Decoupling Energy:                                               0.1003301810
+    28 Broy./Diag. 0.20E+00   33.4     0.00011874       -94.7312161520 -2.14E-03
+  Decoupling Energy:                                               0.1003316148
+    29 Broy./Diag. 0.20E+00   35.6     0.00018538       -94.7290726308  2.14E-03
+  Decoupling Energy:                                               0.1003319870
+    30 Broy./Diag. 0.20E+00   33.5     0.00011079       -94.7284682078  6.04E-04
+  Decoupling Energy:                                               0.1003323911
+    31 Broy./Diag. 0.20E+00   35.1     0.00004730       -94.7307988116 -2.33E-03
+  Decoupling Energy:                                               0.1003329767
+    32 Broy./Diag. 0.20E+00   38.0     0.00016848       -94.7273102685  3.49E-03
+  Decoupling Energy:                                               0.1003321719
+    33 Broy./Diag. 0.20E+00   36.9     0.00016958       -94.7276332758 -3.23E-04
+  Decoupling Energy:                                               0.1003319413
+    34 Broy./Diag. 0.20E+00   35.5     0.00011819       -94.7323748261 -4.74E-03
+  Decoupling Energy:                                               0.1003315209
+    35 Broy./Diag. 0.20E+00   34.0     0.00010346       -94.7305272829  1.85E-03
+  Decoupling Energy:                                               0.1003307868
+    36 Broy./Diag. 0.20E+00   32.7     0.00010171       -94.7294243874  1.10E-03
+  Decoupling Energy:                                               0.1003306951
+    37 Broy./Diag. 0.20E+00   33.0     0.00004104       -94.7316686801 -2.24E-03
+  Decoupling Energy:                                               0.1003308552
+    38 Broy./Diag. 0.20E+00   38.1     0.00005105       -94.7313414713  3.27E-04
+  Decoupling Energy:                                               0.1003307323
+    39 Broy./Diag. 0.20E+00   32.7     0.00002662       -94.7306189791  7.22E-04
+  Decoupling Energy:                                               0.1003306904
+    40 Broy./Diag. 0.20E+00   39.5     0.00001325       -94.7314963432 -8.77E-04
+  Decoupling Energy:                                               0.1003307408
+    41 Broy./Diag. 0.20E+00   38.5     0.00000946       -94.7316716548 -1.75E-04
+  Decoupling Energy:                                               0.1003307175
+    42 Broy./Diag. 0.20E+00   35.8     0.00001030       -94.7315221851  1.49E-04
+  Decoupling Energy:                                               0.1003307013
+    43 Broy./Diag. 0.20E+00   27.7     0.00000772       -94.7317846985 -2.63E-04
+  Decoupling Energy:                                               0.1003307456
+    44 Broy./Diag. 0.20E+00   27.9     0.00001183       -94.7319501646 -1.65E-04
+  Decoupling Energy:                                               0.1003307486
+    45 Broy./Diag. 0.20E+00   29.1     0.00000080       -94.7319311515  1.90E-05
+  Decoupling Energy:                                               0.1003307571
+    46 Broy./Diag. 0.20E+00   30.0     0.00001154       -94.7318801899  5.10E-05
+  Decoupling Energy:                                               0.1003307648
+    47 Broy./Diag. 0.20E+00   29.9     0.00000304       -94.7318318242  4.84E-05
+  Decoupling Energy:                                               0.1003307643
+    48 Broy./Diag. 0.20E+00   30.0     0.00000669       -94.7318778717 -4.60E-05
+  Decoupling Energy:                                               0.1003307649
+    49 Broy./Diag. 0.20E+00   29.9     0.00000189       -94.7319209950 -4.31E-05
+  Decoupling Energy:                                               0.1003307652
+    50 Broy./Diag. 0.20E+00   29.8     0.00000417       -94.7318458955  7.51E-05
+  Decoupling Energy:                                               0.1003307687
+    51 Broy./Diag. 0.20E+00   29.9     0.00000439       -94.7318045135  4.14E-05
+  Decoupling Energy:                                               0.1003307698
+    52 Broy./Diag. 0.20E+00   30.8     0.00000144       -94.7318269680 -2.25E-05
+  Decoupling Energy:                                               0.1003307714
+    53 Broy./Diag. 0.20E+00   31.1     0.00000253       -94.7318171853  9.78E-06
+  Decoupling Energy:                                               0.1003307737
+    54 Broy./Diag. 0.20E+00   30.1     0.00000057       -94.7318100783  7.11E-06
+  Decoupling Energy:                                               0.1003307752
+    55 Broy./Diag. 0.20E+00   30.1     0.00000075       -94.7318209512 -1.09E-05
+  Decoupling Energy:                                               0.1003307780
+    56 Broy./Diag. 0.20E+00   29.9     0.00000091       -94.7318218108 -8.60E-07
+  Decoupling Energy:                                               0.1003307779
+    57 Broy./Diag. 0.20E+00   30.2     0.00000058       -94.7318245384 -2.73E-06
+  Decoupling Energy:                                               0.1003307759
+    58 Broy./Diag. 0.20E+00   28.5     0.00000049       -94.7318308884 -6.35E-06
+  Decoupling Energy:                                               0.1003307758
+    59 Broy./Diag. 0.20E+00   28.9     0.00000048       -94.7318275556  3.33E-06
+  Decoupling Energy:                                               0.1003307744
+    60 Broy./Diag. 0.20E+00   28.2     0.00000015       -94.7318247064  2.85E-06
+  Decoupling Energy:                                               0.1003307742
+    61 Broy./Diag. 0.20E+00   29.5     0.00000038       -94.7318289080 -4.20E-06
+  Decoupling Energy:                                               0.1003307739
+    62 Broy./Diag. 0.20E+00   29.6     0.00000025       -94.7318292745 -3.67E-07
+  Decoupling Energy:                                               0.1003307738
+    63 Broy./Diag. 0.20E+00   30.3     0.00000009       -94.7318286329  6.42E-07
 
-  *** SCF run converged in    69 steps ***
+  *** SCF run converged in    63 steps ***
 
 
   Electronic density on regular grids:        -40.9999999997        0.0000000003
@@ -1465,115 +1451,115 @@
 
   Overlap energy of the core charge distribution:               0.00000110817884
   Self energy of the core charge distribution:               -181.34206307695999
-  Core Hamiltonian energy:                                     56.89624242766931
-  Hartree energy:                                              51.17863790826107
-  Exchange-correlation energy:                                -17.39589386093240
-  Hartree-Fock Exchange energy:                                -4.06747987368688
+  Core Hamiltonian energy:                                     56.89696502650723
+  Hartree energy:                                              51.17811539475838
+  Exchange-correlation energy:                                -17.39606500103666
+  Hartree-Fock Exchange energy:                                -4.06878208436456
 
-  Total energy:                                               -94.73055536747005
+  Total energy:                                               -94.73182863291674
 
  MO| ALPHA EIGENVALUES AND OCCUPATION NUMBERS
  MO|
  MO|  Index      Eigenvalue [a.u.]        Eigenvalue [eV]             Occupation
- MO|      1              -1.258383             -34.242348               1.000000
- MO|      2              -1.247216             -33.938473               1.000000
- MO|      3              -1.247207             -33.938226               1.000000
- MO|      4              -1.240476             -33.755064               1.000000
- MO|      5              -0.867675             -23.610637               1.000000
- MO|      6              -0.844945             -22.992121               1.000000
- MO|      7              -0.843376             -22.949431               1.000000
- MO|      8              -0.840723             -22.877239               1.000000
- MO|      9              -0.840717             -22.877084               1.000000
- MO|     10              -0.840046             -22.858820               1.000000
- MO|     11              -0.840032             -22.858445               1.000000
- MO|     12              -0.829878             -22.582139               1.000000
- MO|     13              -0.815195             -22.182580               1.000000
- MO|     14              -0.796195             -21.665570               1.000000
- MO|     15              -0.745502             -20.286151               1.000000
- MO|     16              -0.729625             -19.854094               1.000000
- MO|     17              -0.729583             -19.852969               1.000000
- MO|     18              -0.701522             -19.089381               1.000000
- MO|     19              -0.701162             -19.079586               1.000000
- MO|     20              -0.701159             -19.079517               1.000000
- MO|     21              -0.599788             -16.321070               1.000000
- MO|     22              -0.323149              -8.793331               0.000000
- MO|     23              -0.301022              -8.191236               0.000000
- MO|     24              -0.268834              -7.315335               0.000000
- MO|     25              -0.268828              -7.315179               0.000000
- MO|     26              -0.238026              -6.477022               0.000000
- MO|     27              -0.200869              -5.465920               0.000000
- MO|     28              -0.195729              -5.326069               0.000000
- MO|     29              -0.189691              -5.161743               0.000000
- MO|     30              -0.189689              -5.161696               0.000000
- MO|     31              -0.188338              -5.124948               0.000000
+ MO|      1              -1.258388             -34.242479               1.000000
+ MO|      2              -1.247221             -33.938621               1.000000
+ MO|      3              -1.247213             -33.938384               1.000000
+ MO|      4              -1.240483             -33.755250               1.000000
+ MO|      5              -0.867691             -23.611060               1.000000
+ MO|      6              -0.845073             -22.995597               1.000000
+ MO|      7              -0.843370             -22.949262               1.000000
+ MO|      8              -0.840719             -22.877138               1.000000
+ MO|      9              -0.840714             -22.876996               1.000000
+ MO|     10              -0.840055             -22.859055               1.000000
+ MO|     11              -0.840043             -22.858721               1.000000
+ MO|     12              -0.829872             -22.581968               1.000000
+ MO|     13              -0.815205             -22.182861               1.000000
+ MO|     14              -0.796241             -21.666830               1.000000
+ MO|     15              -0.745603             -20.288877               1.000000
+ MO|     16              -0.729695             -19.856008               1.000000
+ MO|     17              -0.729627             -19.854164               1.000000
+ MO|     18              -0.701610             -19.091774               1.000000
+ MO|     19              -0.701165             -19.079678               1.000000
+ MO|     20              -0.701153             -19.079340               1.000000
+ MO|     21              -0.599818             -16.321890               1.000000
+ MO|     22              -0.323143              -8.793176               0.000000
+ MO|     23              -0.301007              -8.190822               0.000000
+ MO|     24              -0.268835              -7.315375               0.000000
+ MO|     25              -0.268829              -7.315204               0.000000
+ MO|     26              -0.238024              -6.476973               0.000000
+ MO|     27              -0.200868              -5.465904               0.000000
+ MO|     28              -0.195727              -5.325990               0.000000
+ MO|     29              -0.189689              -5.161706               0.000000
+ MO|     30              -0.189681              -5.161483               0.000000
+ MO|     31              -0.188329              -5.124692               0.000000
  MO| Sum:                                                              21.000000
- MO| E(Fermi):           -0.599788 a.u.        -16.321070 eV
- MO| Band gap:            0.276639 a.u.          7.527739 eV
+ MO| E(Fermi):           -0.599818 a.u.        -16.321890 eV
+ MO| Band gap:            0.276675 a.u.          7.528714 eV
 
 
  MO| BETA EIGENVALUES AND OCCUPATION NUMBERS
  MO|
  MO|  Index      Eigenvalue [a.u.]        Eigenvalue [eV]             Occupation
- MO|      1              -1.253931             -34.121199               1.000000
- MO|      2              -1.242819             -33.818816               1.000000
- MO|      3              -1.242811             -33.818595               1.000000
- MO|      4              -1.235280             -33.613690               1.000000
- MO|      5              -0.865355             -23.547506               1.000000
- MO|      6              -0.841732             -22.904680               1.000000
- MO|      7              -0.838267             -22.810402               1.000000
- MO|      8              -0.838254             -22.810045               1.000000
- MO|      9              -0.838055             -22.804647               1.000000
- MO|     10              -0.838050             -22.804509               1.000000
- MO|     11              -0.828104             -22.533863               1.000000
- MO|     12              -0.813360             -22.132654               1.000000
- MO|     13              -0.776006             -21.116205               1.000000
- MO|     14              -0.732527             -19.933074               1.000000
- MO|     15              -0.703722             -19.149245               1.000000
- MO|     16              -0.701217             -19.081085               1.000000
- MO|     17              -0.701156             -19.079418               1.000000
- MO|     18              -0.687927             -18.719446               1.000000
- MO|     19              -0.687925             -18.719381               1.000000
- MO|     20              -0.670979             -18.258258               1.000000
- MO|     21              -0.415162             -11.297134               0.000000
- MO|     22              -0.318454              -8.665582               0.000000
- MO|     23              -0.303874              -8.268835               0.000000
- MO|     24              -0.268072              -7.294617               0.000000
- MO|     25              -0.268068              -7.294503               0.000000
- MO|     26              -0.233707              -6.359482               0.000000
- MO|     27              -0.198752              -5.408315               0.000000
- MO|     28              -0.195028              -5.306981               0.000000
- MO|     29              -0.188716              -5.135217               0.000000
- MO|     30              -0.188715              -5.135184               0.000000
+ MO|      1              -1.253934             -34.121270               1.000000
+ MO|      2              -1.242823             -33.818925               1.000000
+ MO|      3              -1.242813             -33.818674               1.000000
+ MO|      4              -1.235285             -33.613806               1.000000
+ MO|      5              -0.865368             -23.547869               1.000000
+ MO|      6              -0.841725             -22.904500               1.000000
+ MO|      7              -0.838275             -22.810625               1.000000
+ MO|      8              -0.838263             -22.810289               1.000000
+ MO|      9              -0.838050             -22.804490               1.000000
+ MO|     10              -0.838044             -22.804349               1.000000
+ MO|     11              -0.828097             -22.533677               1.000000
+ MO|     12              -0.813370             -22.132913               1.000000
+ MO|     13              -0.776014             -21.116411               1.000000
+ MO|     14              -0.732618             -19.935560               1.000000
+ MO|     15              -0.703750             -19.150014               1.000000
+ MO|     16              -0.701259             -19.082219               1.000000
+ MO|     17              -0.701174             -19.079908               1.000000
+ MO|     18              -0.687920             -18.719261               1.000000
+ MO|     19              -0.687910             -18.718987               1.000000
+ MO|     20              -0.671030             -18.259655               1.000000
+ MO|     21              -0.415225             -11.298837               0.000000
+ MO|     22              -0.318450              -8.665463               0.000000
+ MO|     23              -0.303862              -8.268505               0.000000
+ MO|     24              -0.268074              -7.294675               0.000000
+ MO|     25              -0.268069              -7.294519               0.000000
+ MO|     26              -0.233707              -6.359479               0.000000
+ MO|     27              -0.198749              -5.408248               0.000000
+ MO|     28              -0.195025              -5.306888               0.000000
+ MO|     29              -0.188715              -5.135187               0.000000
+ MO|     30              -0.188707              -5.134971               0.000000
  MO| Sum:                                                              20.000000
- MO| E(Fermi):           -0.670979 a.u.        -18.258258 eV
- MO| Band gap:            0.255817 a.u.          6.961124 eV
+ MO| E(Fermi):           -0.671030 a.u.        -18.259655 eV
+ MO| Band gap:            0.255805 a.u.          6.960818 eV
 
 
   Integrated spin density:                                          1.0000000000
-  Integrated absolute spin density:                                 1.1548434885
-  Ideal and single determinant S**2 :                    0.750000       0.755232
+  Integrated absolute spin density:                                 1.1548915100
+  Ideal and single determinant S**2 :                    0.750000       0.755235
 
  !-----------------------------------------------------------------------------!
                      Mulliken Population Analysis
 
  #  Atom  Element  Kind  Atomic population (alpha,beta) Net charge  Spin moment
-       1     Cu       1         5.558448     4.890365     0.551187     0.668083
-       2     N        2         2.586344     2.499722    -0.086066     0.086623
-       3     H        3         0.422347     0.423403     0.154250    -0.001056
-       4     H        3         0.422394     0.423442     0.154164    -0.001048
-       5     H        3         0.429179     0.430746     0.140075    -0.001567
-       6     N        2         2.587007     2.500374    -0.087380     0.086633
-       7     H        3         0.422262     0.423283     0.154455    -0.001021
-       8     H        3         0.422108     0.423136     0.154756    -0.001027
-       9     H        3         0.428937     0.430484     0.140578    -0.001547
-      10     N        2         2.587321     2.500729    -0.088051     0.086592
-      11     H        3         0.422290     0.423344     0.154366    -0.001054
-      12     H        3         0.422103     0.423139     0.154758    -0.001036
-      13     H        3         0.428766     0.430324     0.140910    -0.001557
-      14     N        2         2.586889     2.500299    -0.087188     0.086590
-      15     H        3         0.422193     0.423217     0.154591    -0.001024
-      16     H        3         0.422209     0.423238     0.154554    -0.001029
-      17     H        3         0.429201     0.430756     0.140043    -0.001556
+       1     Cu       1         5.558429     4.890444     0.551127     0.667984
+       2     N        2         2.586786     2.500164    -0.086951     0.086622
+       3     H        3         0.422018     0.423063     0.154918    -0.001045
+       4     H        3         0.422414     0.423452     0.154134    -0.001037
+       5     H        3         0.429041     0.430613     0.140346    -0.001571
+       6     N        2         2.587380     2.500737    -0.088117     0.086643
+       7     H        3         0.422184     0.423215     0.154600    -0.001031
+       8     H        3         0.422205     0.423229     0.154566    -0.001024
+       9     H        3         0.428702     0.430268     0.141030    -0.001566
+      10     N        2         2.587023     2.500391    -0.087414     0.086632
+      11     H        3         0.422324     0.423361     0.154315    -0.001036
+      12     H        3         0.422344     0.423376     0.154280    -0.001032
+      13     H        3         0.428818     0.430381     0.140801    -0.001563
+      14     N        2         2.586715     2.500044    -0.086759     0.086671
+      15     H        3         0.422298     0.423338     0.154364    -0.001039
+      16     H        3         0.422014     0.423057     0.154928    -0.001043
+      17     H        3         0.429303     0.430867     0.139830    -0.001563
  # Total charge and spin       21.000000    20.000000     2.000000     1.000000
 
  !-----------------------------------------------------------------------------!
@@ -1603,7 +1589,7 @@
   Total Charge                                                            2.000
  !-----------------------------------------------------------------------------!
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -94.730555367470046
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -94.731828632916745
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -1620,210 +1606,210 @@
  flops    14 x    30 x    29              1169280       0.0%    100.0%      0.0%     
  flops    29 x    30 x    14              1169280       0.0%    100.0%      0.0%     
  flops    14 x    30 x    14              1693440       0.0%    100.0%      0.0%     
- flops    41 x    41 x    20              4639560       0.0%    100.0%      0.0%     
- flops    41 x    41 x    21              4871538       0.0%    100.0%      0.0%     
- flops    14 x    41 x    20              6336960       0.0%    100.0%      0.0%     
- flops     2 x     2 x    41              6518016       0.0%    100.0%      0.0%     
- flops     2 x    41 x     2              6518016       0.0%    100.0%      0.0%     
- flops    14 x    41 x    21              6653808       0.0%    100.0%      0.0%     
- flops     2 x    41 x    41             11134944       0.0%    100.0%      0.0%     
- flops    41 x    41 x     2             11134944       0.0%    100.0%      0.0%     
- flops     2 x    11 x    41             11949696       0.0%    100.0%      0.0%     
- flops     2 x    41 x    11             11949696       0.0%    100.0%      0.0%     
- flops    11 x     2 x    41             11949696       0.0%    100.0%      0.0%     
- flops    11 x    41 x     2             11949696       0.0%    100.0%      0.0%     
- flops    41 x    14 x    20             12673920       0.0%    100.0%      0.0%     
- flops    29 x    41 x    20             13126560       0.0%    100.0%      0.0%     
- flops    41 x    14 x    21             13307616       0.0%    100.0%      0.0%     
- flops    29 x    41 x    21             13782888       0.0%    100.0%      0.0%     
- flops     2 x    29 x     2             15457464       0.0%    100.0%      0.0%     
- flops     2 x    14 x     2             15983184       0.0%    100.0%      0.0%     
- flops     2 x     2 x    29             18440752       0.0%    100.0%      0.0%     
- flops    41 x    41 x    11             20414064       0.0%    100.0%      0.0%     
- flops    11 x    41 x    41             20414064       0.0%    100.0%      0.0%     
- flops    11 x    11 x    41             21907776       0.0%    100.0%      0.0%     
- flops    11 x    41 x    11             21907776       0.0%    100.0%      0.0%     
- flops    29 x    29 x    20             23211600       0.0%    100.0%      0.0%     
- flops    29 x    29 x    21             24372180       0.0%    100.0%      0.0%     
- flops    29 x    14 x    20             24652320       0.0%    100.0%      0.0%     
- flops    29 x    14 x    21             25884936       0.0%    100.0%      0.0%     
- flops     2 x     2 x    14             26061952       0.0%    100.0%      0.0%     
- flops    14 x    29 x    20             29134560       0.0%    100.0%      0.0%     
- flops    14 x    29 x    21             30591288       0.0%    100.0%      0.0%     
- flops     2 x    41 x    29             31047168       0.0%    100.0%      0.0%     
- flops     2 x    29 x    41             31047168       0.0%    100.0%      0.0%     
- flops    29 x    41 x     2             31503744       0.0%    100.0%      0.0%     
- flops    41 x    29 x     2             31503744       0.0%    100.0%      0.0%     
- flops    11 x    29 x     2             33468204       0.0%    100.0%      0.0%     
- flops     2 x    11 x    29             33808896       0.0%    100.0%      0.0%     
- flops    11 x     2 x    29             33808896       0.0%    100.0%      0.0%     
- flops     2 x    29 x    11             33808896       0.0%    100.0%      0.0%     
- flops     2 x     2 x   463             36802944       0.0%    100.0%      0.0%     
- flops    11 x    14 x     2             37816240       0.0%    100.0%      0.0%     
- flops     2 x     2 x   512             40697856       0.0%    100.0%      0.0%     
- flops    14 x    14 x    20             42194880       0.0%    100.0%      0.0%     
- flops    14 x    14 x    21             44304624       0.0%    100.0%      0.0%     
- flops     2 x    14 x    41             44964864       0.0%    100.0%      0.0%     
- flops     2 x    41 x    14             44964864       0.0%    100.0%      0.0%     
- flops    41 x    14 x     2             45626112       0.0%    100.0%      0.0%     
- flops    14 x    41 x     2             45626112       0.0%    100.0%      0.0%     
- flops     2 x    11 x    14             48906704       0.0%    100.0%      0.0%     
- flops    11 x     2 x    14             48915328       0.0%    100.0%      0.0%     
- flops     2 x    14 x    11             48919640       0.0%    100.0%      0.0%     
- flops    11 x    41 x    29             56919808       0.0%    100.0%      0.0%     
- flops    11 x    29 x    41             56919808       0.0%    100.0%      0.0%     
- flops     2 x    33 x    33             57708288       0.0%    100.0%      0.0%     
- flops    29 x    41 x    11             57756864       0.0%    100.0%      0.0%     
- flops    41 x    29 x    11             57756864       0.0%    100.0%      0.0%     
- flops    11 x    11 x    29             61982976       0.0%    100.0%      0.0%     
- flops    11 x    29 x    11             61982976       0.0%    100.0%      0.0%     
- flops     2 x    11 x   463             67472064       0.0%    100.0%      0.0%     
- flops    11 x     2 x   463             67472064       0.0%    100.0%      0.0%     
- flops     2 x    11 x   512             74612736       0.0%    100.0%      0.0%     
- flops    11 x     2 x   512             74612736       0.0%    100.0%      0.0%     
- flops     2 x   187 x    33             81753408       0.0%    100.0%      0.0%     
- flops    11 x    14 x    41             82435584       0.0%    100.0%      0.0%     
- flops    11 x    41 x    14             82435584       0.0%    100.0%      0.0%     
- flops    41 x    14 x    11             83647872       0.0%    100.0%      0.0%     
- flops    14 x    41 x    11             83647872       0.0%    100.0%      0.0%     
- flops     2 x    29 x    29             88163712       0.0%    100.0%      0.0%     
- flops    29 x    29 x     2             89132544       0.0%    100.0%      0.0%     
- flops    11 x    11 x    14             89768448       0.0%    100.0%      0.0%     
- flops    11 x    14 x    11             89768448       0.0%    100.0%      0.0%     
- flops    11 x    33 x    33            105798528       0.0%    100.0%      0.0%     
- flops    14 x    29 x     2            118259680       0.0%    100.0%      0.0%     
- flops    11 x    11 x   463            123698784       0.0%    100.0%      0.0%     
- flops     2 x    36 x    33            125908992       0.0%    100.0%      0.0%     
- flops     2 x    33 x    36            125908992       0.0%    100.0%      0.0%     
- flops     2 x    14 x    29            127217664       0.0%    100.0%      0.0%     
- flops     2 x    29 x    14            127217664       0.0%    100.0%      0.0%     
- flops    29 x    14 x     2            128966712       0.0%    100.0%      0.0%     
- flops    11 x    11 x   512            136790016       0.0%    100.0%      0.0%     
- flops    11 x   187 x    33            149881248       0.0%    100.0%      0.0%     
- flops    14 x    14 x     2            157979920       0.0%    100.0%      0.0%     
- flops     2 x    33 x    92            160883712       0.0%    100.0%      0.0%     
- flops     2 x    92 x    33            160883712       0.0%    100.0%      0.0%     
- flops    11 x    29 x    29            161633472       0.0%    100.0%      0.0%     
- flops    29 x    29 x    11            163409664       0.0%    100.0%      0.0%     
- flops     2 x   187 x    36            178371072       0.0%    100.0%      0.0%     
- flops     2 x    14 x    14            184021264       0.0%    100.0%      0.0%     
- flops     2 x   187 x    92            227918592       0.0%    100.0%      0.0%     
- flops    11 x    36 x    33            230833152       0.0%    100.0%      0.0%     
- flops    11 x    33 x    36            230833152       0.0%    100.0%      0.0%     
- flops    11 x    14 x    29            233232384       0.0%    100.0%      0.0%     
- flops    11 x    29 x    14            233232384       0.0%    100.0%      0.0%     
- flops    29 x    14 x    11            236662272       0.0%    100.0%      0.0%     
- flops    14 x    29 x    11            236662272       0.0%    100.0%      0.0%     
- flops     2 x    36 x    36            274710528       0.0%    100.0%      0.0%     
- flops    11 x    33 x    92            294953472       0.0%    100.0%      0.0%     
- flops    11 x    92 x    33            294953472       0.0%    100.0%      0.0%     
- flops    11 x   187 x    36            327013632       0.0%    100.0%      0.0%     
- flops    11 x    14 x    14            338198784       0.0%    100.0%      0.0%     
- flops    14 x    14 x    11            342752256       0.0%    100.0%      0.0%     
- flops     2 x    36 x    92            351019008       0.0%    100.0%      0.0%     
- flops     2 x    92 x    36            351019008       0.0%    100.0%      0.0%     
- flops    11 x   187 x    92            417850752       0.0%    100.0%      0.0%     
- flops     2 x    92 x    92            448524288       0.0%    100.0%      0.0%     
- flops    11 x    36 x    36            503635968       0.0%    100.0%      0.0%     
- flops    32 x     2 x    41            590966784       0.0%    100.0%      0.0%     
- flops    32 x    41 x     2            590966784       0.0%    100.0%      0.0%     
- flops     2 x    32 x    41            590966784       0.0%    100.0%      0.0%     
- flops     2 x    41 x    32            590966784       0.0%    100.0%      0.0%     
- flops    11 x    36 x    92            643534848       0.0%    100.0%      0.0%     
- flops    11 x    92 x    36            643534848       0.0%    100.0%      0.0%     
- flops    11 x    92 x    92            822294528       0.0%    100.0%      0.0%     
- flops    32 x    41 x    41           1009568256       0.0%    100.0%      0.0%     
- flops    41 x    41 x    32           1009568256       0.0%    100.0%      0.0%     
- flops    32 x    11 x    41           1083439104       0.0%    100.0%      0.0%     
- flops    32 x    41 x    11           1083439104       0.0%    100.0%      0.0%     
- flops    11 x    32 x    41           1083439104       0.0%    100.0%      0.0%     
- flops    11 x    41 x    32           1083439104       0.0%    100.0%      0.0%     
- flops    32 x    29 x     2           1638079616       0.0%    100.0%      0.0%     
- flops     2 x    29 x    32           1669861760       0.0%    100.0%      0.0%     
- flops    32 x     2 x    29           1672003584       0.0%    100.0%      0.0%     
- flops     2 x    32 x    29           1672003584       0.0%    100.0%      0.0%     
- flops    32 x    14 x     2           1880297216       0.0%    100.0%      0.0%     
- flops     2 x    14 x    32           2300788224       0.0%    100.0%      0.0%     
- flops    32 x     2 x    14           2416544256       0.0%    100.0%      0.0%     
- flops     2 x    32 x    14           2417737728       0.0%    100.0%      0.0%     
- flops    32 x    41 x    29           2814943232       0.0%    100.0%      0.0%     
- flops    32 x    29 x    41           2814943232       0.0%    100.0%      0.0%     
- flops    29 x    41 x    32           2856339456       0.0%    100.0%      0.0%     
- flops    41 x    29 x    32           2856339456       0.0%    100.0%      0.0%     
- flops    32 x    11 x    29           3065339904       0.0%    100.0%      0.0%     
- flops    11 x    32 x    29           3065339904       0.0%    100.0%      0.0%     
- flops    32 x    29 x    11           3065339904       0.0%    100.0%      0.0%     
- flops    11 x    29 x    32           3065339904       0.0%    100.0%      0.0%     
- flops    32 x     2 x   463           3336800256       0.0%    100.0%      0.0%     
- flops     2 x    32 x   463           3336800256       0.0%    100.0%      0.0%     
- flops    32 x     2 x   512           3689938944       0.0%    100.0%      0.0%     
- flops     2 x    32 x   512           3689938944       0.0%    100.0%      0.0%     
- flops    32 x    14 x    41           4076814336       0.0%    100.0%      0.0%     
- flops    32 x    41 x    14           4076814336       0.0%    100.0%      0.0%     
- flops    41 x    14 x    32           4136767488       0.0%    100.0%      0.0%     
- flops    14 x    41 x    32           4136767488       0.0%    100.0%      0.0%     
- flops    11 x    14 x    32           4417942144       0.0%    100.0%      0.0%     
- flops    32 x    11 x    14           4439290240       0.0%    100.0%      0.0%     
- flops    11 x    32 x    14           4439339520       0.0%    100.0%      0.0%     
- flops    32 x    14 x    11           4439457792       0.0%    100.0%      0.0%     
- flops    32 x    33 x    33           5232218112       0.0%    100.0%      0.0%     
- flops    32 x    11 x   463           6117467136       0.0%    100.0%      0.0%     
- flops    11 x    32 x   463           6117467136       0.0%    100.0%      0.0%     
- flops    32 x    11 x   512           6764888064       0.0%    100.0%      0.0%     
- flops    11 x    32 x   512           6764888064       0.0%    100.0%      0.0%     
- flops    32 x   187 x    33           7412308992       0.0%    100.0%      0.0%     
- flops    32 x    29 x    29           7993509888       0.0%    100.0%      0.0%     
- flops    29 x    29 x    32           8081350656       0.0%    100.0%      0.0%     
- flops    32 x    36 x    33          11415748608       0.0%    100.0%      0.0%     
- flops    32 x    33 x    36          11415748608       0.0%    100.0%      0.0%     
- flops    32 x    14 x    29          11534401536       0.0%    100.0%      0.0%     
- flops    32 x    29 x    14          11534401536       0.0%    100.0%      0.0%     
- flops    29 x    14 x    32          11704025088       0.0%    100.0%      0.0%     
- flops    14 x    29 x    32          11704025088       0.0%    100.0%      0.0%     
- flops    32 x    33 x    92          14586789888       0.0%    100.0%      0.0%     
- flops    32 x    92 x    33          14586789888       0.0%    100.0%      0.0%     
- flops    32 x   187 x    36          16172310528       0.0%    100.0%      0.0%     
- flops    32 x    14 x    14          16725467136       0.0%    100.0%      0.0%     
- flops    14 x    14 x    32          16914392320       0.0%    100.0%      0.0%     
- flops    32 x   187 x    92          20664619008       0.0%    100.0%      0.0%     
- flops    32 x    36 x    36          24907087872       0.0%    100.0%      0.0%     
- flops    32 x    36 x    92          31825723392       0.0%    100.0%      0.0%     
- flops    32 x    92 x    36          31825723392       0.0%    100.0%      0.0%     
- flops    32 x    92 x    92          40666202112       0.0%    100.0%      0.0%     
- flops    32 x    32 x    41          53580988416       0.0%    100.0%      0.0%     
- flops    32 x    41 x    32          53580988416       0.0%    100.0%      0.0%     
- flops    32 x    32 x    29         151594991616       0.0%    100.0%      0.0%     
- flops    32 x    29 x    32         151594991616       0.0%    100.0%      0.0%     
- flops    32 x    14 x    32         217403949056       0.0%    100.0%      0.0%     
- flops    32 x    32 x    14         219504603136       0.0%    100.0%      0.0%     
- flops    32 x    32 x   463         302536556544       0.0%    100.0%      0.0%     
- flops    32 x    32 x   512         334554464256       0.0%    100.0%      0.0%     
- flops inhomo. stacks                294930590528     100.0%      0.0%      0.0%
- flops total                         2.241014E+12      13.2%     86.8%      0.0%
- flops max/rank                    668.490218E+09      19.1%     80.9%      0.0%
- matmuls inhomo. stacks                   1012403     100.0%      0.0%      0.0%
- matmuls total                           42702368       2.4%     97.6%      0.0%
- number of processed stacks                383448       4.5%     95.5%      0.0%
+ flops    41 x    41 x    20              4236120       0.0%    100.0%      0.0%     
+ flops    41 x    41 x    21              4447926       0.0%    100.0%      0.0%     
+ flops    14 x    41 x    20              5785920       0.0%    100.0%      0.0%     
+ flops     2 x     2 x    41              5951232       0.0%    100.0%      0.0%     
+ flops     2 x    41 x     2              5951232       0.0%    100.0%      0.0%     
+ flops    14 x    41 x    21              6075216       0.0%    100.0%      0.0%     
+ flops     2 x    41 x    41             10166688       0.0%    100.0%      0.0%     
+ flops    41 x    41 x     2             10166688       0.0%    100.0%      0.0%     
+ flops     2 x    11 x    41             10910592       0.0%    100.0%      0.0%     
+ flops     2 x    41 x    11             10910592       0.0%    100.0%      0.0%     
+ flops    11 x     2 x    41             10910592       0.0%    100.0%      0.0%     
+ flops    11 x    41 x     2             10910592       0.0%    100.0%      0.0%     
+ flops    41 x    14 x    20             11571840       0.0%    100.0%      0.0%     
+ flops    29 x    41 x    20             11985120       0.0%    100.0%      0.0%     
+ flops    41 x    14 x    21             12150432       0.0%    100.0%      0.0%     
+ flops    29 x    41 x    21             12584376       0.0%    100.0%      0.0%     
+ flops     2 x    29 x     2             14304424       0.0%    100.0%      0.0%     
+ flops     2 x    14 x     2             14585872       0.0%    100.0%      0.0%     
+ flops     2 x     2 x    29             16837632       0.0%    100.0%      0.0%     
+ flops    41 x    41 x    11             18638928       0.0%    100.0%      0.0%     
+ flops    11 x    41 x    41             18638928       0.0%    100.0%      0.0%     
+ flops    11 x    11 x    41             20002752       0.0%    100.0%      0.0%     
+ flops    11 x    41 x    11             20002752       0.0%    100.0%      0.0%     
+ flops    29 x    29 x    20             21193200       0.0%    100.0%      0.0%     
+ flops    29 x    29 x    21             22252860       0.0%    100.0%      0.0%     
+ flops    29 x    14 x    20             22508640       0.0%    100.0%      0.0%     
+ flops    29 x    14 x    21             23634072       0.0%    100.0%      0.0%     
+ flops     2 x     2 x    14             23916592       0.0%    100.0%      0.0%     
+ flops    14 x    29 x    20             26601120       0.0%    100.0%      0.0%     
+ flops    14 x    29 x    21             27931176       0.0%    100.0%      0.0%     
+ flops     2 x    41 x    29             28307712       0.0%    100.0%      0.0%     
+ flops     2 x    29 x    41             28307712       0.0%    100.0%      0.0%     
+ flops    29 x    41 x     2             28764288       0.0%    100.0%      0.0%     
+ flops    41 x    29 x     2             28764288       0.0%    100.0%      0.0%     
+ flops    11 x    29 x     2             30541060       0.0%    100.0%      0.0%     
+ flops     2 x    11 x    29             30868992       0.0%    100.0%      0.0%     
+ flops    11 x     2 x    29             30868992       0.0%    100.0%      0.0%     
+ flops     2 x    29 x    11             30868992       0.0%    100.0%      0.0%     
+ flops     2 x     2 x   463             33602688       0.0%    100.0%      0.0%     
+ flops    11 x    14 x     2             34259456       0.0%    100.0%      0.0%     
+ flops     2 x     2 x   512             37158912       0.0%    100.0%      0.0%     
+ flops    14 x    14 x    20             38525760       0.0%    100.0%      0.0%     
+ flops    14 x    14 x    21             40452048       0.0%    100.0%      0.0%     
+ flops     2 x    14 x    41             40997376       0.0%    100.0%      0.0%     
+ flops     2 x    41 x    14             40997376       0.0%    100.0%      0.0%     
+ flops    41 x    14 x     2             41658624       0.0%    100.0%      0.0%     
+ flops    14 x    41 x     2             41658624       0.0%    100.0%      0.0%     
+ flops     2 x    14 x    11             44632896       0.0%    100.0%      0.0%     
+ flops     2 x    11 x    14             44653840       0.0%    100.0%      0.0%     
+ flops    11 x     2 x    14             44661232       0.0%    100.0%      0.0%     
+ flops    11 x    41 x    29             51897472       0.0%    100.0%      0.0%     
+ flops    11 x    29 x    41             51897472       0.0%    100.0%      0.0%     
+ flops     2 x    33 x    33             52690176       0.0%    100.0%      0.0%     
+ flops    29 x    41 x    11             52734528       0.0%    100.0%      0.0%     
+ flops    41 x    29 x    11             52734528       0.0%    100.0%      0.0%     
+ flops    11 x    11 x    29             56593152       0.0%    100.0%      0.0%     
+ flops    11 x    29 x    11             56593152       0.0%    100.0%      0.0%     
+ flops     2 x    11 x   463             61604928       0.0%    100.0%      0.0%     
+ flops    11 x     2 x   463             61604928       0.0%    100.0%      0.0%     
+ flops     2 x    11 x   512             68124672       0.0%    100.0%      0.0%     
+ flops    11 x     2 x   512             68124672       0.0%    100.0%      0.0%     
+ flops     2 x   187 x    33             74644416       0.0%    100.0%      0.0%     
+ flops    11 x    14 x    41             75161856       0.0%    100.0%      0.0%     
+ flops    11 x    41 x    14             75161856       0.0%    100.0%      0.0%     
+ flops    41 x    14 x    11             76374144       0.0%    100.0%      0.0%     
+ flops    14 x    41 x    11             76374144       0.0%    100.0%      0.0%     
+ flops     2 x    29 x    29             80413056       0.0%    100.0%      0.0%     
+ flops    29 x    29 x     2             81381888       0.0%    100.0%      0.0%     
+ flops    11 x    11 x    14             81962496       0.0%    100.0%      0.0%     
+ flops    11 x    14 x    11             81962496       0.0%    100.0%      0.0%     
+ flops    11 x    33 x    33             96598656       0.0%    100.0%      0.0%     
+ flops    14 x    29 x     2            108325672       0.0%    100.0%      0.0%     
+ flops    11 x    11 x   463            112942368       0.0%    100.0%      0.0%     
+ flops     2 x    36 x    33            114960384       0.0%    100.0%      0.0%     
+ flops     2 x    33 x    36            114960384       0.0%    100.0%      0.0%     
+ flops     2 x    14 x    29            115992576       0.0%    100.0%      0.0%     
+ flops     2 x    29 x    14            115992576       0.0%    100.0%      0.0%     
+ flops    29 x    14 x     2            117761112       0.0%    100.0%      0.0%     
+ flops    11 x    11 x   512            124895232       0.0%    100.0%      0.0%     
+ flops    11 x   187 x    33            136848096       0.0%    100.0%      0.0%     
+ flops    14 x    14 x     2            143680544       0.0%    100.0%      0.0%     
+ flops     2 x    33 x    92            146893824       0.0%    100.0%      0.0%     
+ flops     2 x    92 x    33            146893824       0.0%    100.0%      0.0%     
+ flops    11 x    29 x    29            147423936       0.0%    100.0%      0.0%     
+ flops    29 x    29 x    11            149200128       0.0%    100.0%      0.0%     
+ flops     2 x   187 x    36            162860544       0.0%    100.0%      0.0%     
+ flops     2 x    14 x    14            167972784       0.0%    100.0%      0.0%     
+ flops     2 x   187 x    92            208099584       0.0%    100.0%      0.0%     
+ flops    11 x    36 x    33            210760704       0.0%    100.0%      0.0%     
+ flops    11 x    33 x    36            210760704       0.0%    100.0%      0.0%     
+ flops    11 x    14 x    29            212653056       0.0%    100.0%      0.0%     
+ flops    11 x    29 x    14            212653056       0.0%    100.0%      0.0%     
+ flops    29 x    14 x    11            216082944       0.0%    100.0%      0.0%     
+ flops    14 x    29 x    11            216082944       0.0%    100.0%      0.0%     
+ flops     2 x    36 x    36            250822656       0.0%    100.0%      0.0%     
+ flops    11 x    33 x    92            269305344       0.0%    100.0%      0.0%     
+ flops    11 x    92 x    33            269305344       0.0%    100.0%      0.0%     
+ flops    11 x   187 x    36            298577664       0.0%    100.0%      0.0%     
+ flops    11 x    14 x    14            308394240       0.0%    100.0%      0.0%     
+ flops    14 x    14 x    11            312947712       0.0%    100.0%      0.0%     
+ flops     2 x    36 x    92            320495616       0.0%    100.0%      0.0%     
+ flops     2 x    92 x    36            320495616       0.0%    100.0%      0.0%     
+ flops    11 x   187 x    92            381515904       0.0%    100.0%      0.0%     
+ flops     2 x    92 x    92            409522176       0.0%    100.0%      0.0%     
+ flops    11 x    36 x    36            459841536       0.0%    100.0%      0.0%     
+ flops    32 x     2 x    41            539578368       0.0%    100.0%      0.0%     
+ flops    32 x    41 x     2            539578368       0.0%    100.0%      0.0%     
+ flops     2 x    32 x    41            539578368       0.0%    100.0%      0.0%     
+ flops     2 x    41 x    32            539578368       0.0%    100.0%      0.0%     
+ flops    11 x    36 x    92            587575296       0.0%    100.0%      0.0%     
+ flops    11 x    92 x    36            587575296       0.0%    100.0%      0.0%     
+ flops    11 x    92 x    92            750790656       0.0%    100.0%      0.0%     
+ flops    32 x    41 x    41            921779712       0.0%    100.0%      0.0%     
+ flops    41 x    41 x    32            921779712       0.0%    100.0%      0.0%     
+ flops    32 x    11 x    41            989227008       0.0%    100.0%      0.0%     
+ flops    32 x    41 x    11            989227008       0.0%    100.0%      0.0%     
+ flops    11 x    32 x    41            989227008       0.0%    100.0%      0.0%     
+ flops    11 x    41 x    32            989227008       0.0%    100.0%      0.0%     
+ flops    32 x    29 x     2           1500590848       0.0%    100.0%      0.0%     
+ flops     2 x    29 x    32           1524666880       0.0%    100.0%      0.0%     
+ flops    32 x     2 x    29           1526611968       0.0%    100.0%      0.0%     
+ flops     2 x    32 x    29           1526611968       0.0%    100.0%      0.0%     
+ flops    32 x    14 x     2           1731269120       0.0%    100.0%      0.0%     
+ flops     2 x    14 x    32           2102560768       0.0%    100.0%      0.0%     
+ flops     2 x    32 x    14           2207385600       0.0%    100.0%      0.0%     
+ flops    32 x     2 x    14           2207611392       0.0%    100.0%      0.0%     
+ flops    32 x    41 x    29           2566565888       0.0%    100.0%      0.0%     
+ flops    32 x    29 x    41           2566565888       0.0%    100.0%      0.0%     
+ flops    29 x    41 x    32           2607962112       0.0%    100.0%      0.0%     
+ flops    41 x    29 x    32           2607962112       0.0%    100.0%      0.0%     
+ flops    32 x    11 x    29           2798788608       0.0%    100.0%      0.0%     
+ flops    11 x    32 x    29           2798788608       0.0%    100.0%      0.0%     
+ flops    32 x    29 x    11           2798788608       0.0%    100.0%      0.0%     
+ flops    11 x    29 x    32           2798788608       0.0%    100.0%      0.0%     
+ flops    32 x     2 x   463           3046643712       0.0%    100.0%      0.0%     
+ flops     2 x    32 x   463           3046643712       0.0%    100.0%      0.0%     
+ flops    32 x     2 x   512           3369074688       0.0%    100.0%      0.0%     
+ flops     2 x    32 x   512           3369074688       0.0%    100.0%      0.0%     
+ flops    32 x    14 x    41           3717095424       0.0%    100.0%      0.0%     
+ flops    32 x    41 x    14           3717095424       0.0%    100.0%      0.0%     
+ flops    41 x    14 x    32           3777048576       0.0%    100.0%      0.0%     
+ flops    14 x    41 x    32           3777048576       0.0%    100.0%      0.0%     
+ flops    11 x    14 x    32           4033223040       0.0%    100.0%      0.0%     
+ flops    32 x    11 x    14           4053240576       0.0%    100.0%      0.0%     
+ flops    11 x    32 x    14           4053289856       0.0%    100.0%      0.0%     
+ flops    32 x    14 x    11           4053417984       0.0%    100.0%      0.0%     
+ flops    32 x    33 x    33           4777242624       0.0%    100.0%      0.0%     
+ flops    32 x    11 x   463           5585513472       0.0%    100.0%      0.0%     
+ flops    11 x    32 x   463           5585513472       0.0%    100.0%      0.0%     
+ flops    32 x    11 x   512           6176636928       0.0%    100.0%      0.0%     
+ flops    11 x    32 x   512           6176636928       0.0%    100.0%      0.0%     
+ flops    32 x   187 x    33           6767760384       0.0%    100.0%      0.0%     
+ flops    32 x    29 x    29           7290783744       0.0%    100.0%      0.0%     
+ flops    29 x    29 x    32           7378624512       0.0%    100.0%      0.0%     
+ flops    32 x    36 x    33          10423074816       0.0%    100.0%      0.0%     
+ flops    32 x    33 x    36          10423074816       0.0%    100.0%      0.0%     
+ flops    32 x    14 x    29          10516660224       0.0%    100.0%      0.0%     
+ flops    32 x    29 x    14          10516660224       0.0%    100.0%      0.0%     
+ flops    29 x    14 x    32          10686283776       0.0%    100.0%      0.0%     
+ flops    14 x    29 x    32          10686283776       0.0%    100.0%      0.0%     
+ flops    32 x    33 x    92          13318373376       0.0%    100.0%      0.0%     
+ flops    32 x    92 x    33          13318373376       0.0%    100.0%      0.0%     
+ flops    32 x   187 x    36          14766022656       0.0%    100.0%      0.0%     
+ flops    32 x    14 x    14          15251496960       0.0%    100.0%      0.0%     
+ flops    14 x    14 x    32          15443909376       0.0%    100.0%      0.0%     
+ flops    32 x   187 x    92          18867695616       0.0%    100.0%      0.0%     
+ flops    32 x    36 x    36          22741254144       0.0%    100.0%      0.0%     
+ flops    32 x    36 x    92          29058269184       0.0%    100.0%      0.0%     
+ flops    32 x    92 x    36          29058269184       0.0%    100.0%      0.0%     
+ flops    32 x    92 x    92          37130010624       0.0%    100.0%      0.0%     
+ flops    32 x    32 x    41          48921772032       0.0%    100.0%      0.0%     
+ flops    32 x    41 x    32          48921772032       0.0%    100.0%      0.0%     
+ flops    32 x    32 x    29         138412818432       0.0%    100.0%      0.0%     
+ flops    32 x    29 x    32         138412818432       0.0%    100.0%      0.0%     
+ flops    32 x    14 x    32         198597525504       0.0%    100.0%      0.0%     
+ flops    32 x    32 x    14         200413208576       0.0%    100.0%      0.0%     
+ flops    32 x    32 x   463         276229029888       0.0%    100.0%      0.0%     
+ flops    32 x    32 x   512         305462771712       0.0%    100.0%      0.0%     
+ flops inhomo. stacks                269284707776     100.0%      0.0%      0.0%
+ flops total                         2.046183E+12      13.2%     86.8%      0.0%
+ flops max/rank                    610.360170E+09      19.1%     80.9%      0.0%
+ matmuls inhomo. stacks                    924377     100.0%      0.0%      0.0%
+ matmuls total                           39000536       2.4%     97.6%      0.0%
+ number of processed stacks                350052       4.5%     95.5%      0.0%
  average stack size                                    58.2     113.9       0.0
- marketing flops                     2.056581E+12
+ marketing flops                     1.877749E+12
  -------------------------------------------------------------------------------
- # multiplications                            829
- max memory usage/rank              30.259479E+09
+ # multiplications                            757
+ max memory usage/rank              30.216376E+09
  # max total images/rank                        1
  # max 3D layers                                1
- # MPI messages exchanged                    6632
+ # MPI messages exchanged                    6056
  MPI messages size (bytes):
-  total size                        14.941716E+09
+  total size                        13.642521E+09
   min size                           0.000000E+00
   max size                          11.176992E+06
-  average size                       2.252973E+06
+  average size                       2.252728E+06
  MPI breakdown and total messages size (bytes):
-             size <=      128                 554                        0
+             size <=      128                 506                        0
        128 < size <=     8192                   0                        0
-      8192 < size <=    32768                 552                 14710800
+      8192 < size <=    32768                 504                 13431600
      32768 < size <=   131072                   2                    78000
-    131072 < size <=  4194304                4351               6377853256
-   4194304 < size <= 16777216                1173               8549071296
+    131072 < size <=  4194304                3973               5823331208
+   4194304 < size <= 16777216                1071               7805673792
   16777216 < size                               0                        0
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -1832,10 +1818,10 @@
  -------------------------------------------------------------------------------
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Bcast              188                     12.
- MP_Allreduce         3919                     31.
- MP_Alltoall          7211                  59926.
- MP_ISend             6632                 520425.
- MP_IRecv             6632                 568323.
+ MP_Allreduce         3613                     31.
+ MP_Alltoall          5705                  52667.
+ MP_ISend             6056                 520369.
+ MP_IRecv             6056                 568261.
  -------------------------------------------------------------------------------
 
  -------------------------------------------------------------------------------
@@ -1844,14 +1830,14 @@
  -                                                                             -
  -------------------------------------------------------------------------------
  LP    KERNEL             BACKEND                              COUNT     PERCENT
- 4     collocate ortho    CPU                                 202720      24.02%
- 4     integrate ortho    CPU                                 199824      23.67%
- 5     collocate ortho    CPU                                 170800      20.24%
- 5     integrate ortho    CPU                                 168360      19.95%
- 6     collocate ortho    CPU                                  50680       6.00%
- 6     integrate ortho    CPU                                  49956       5.92%
- 0     integrate general  CPU                                   1088       0.13%
- 0     collocate general  CPU                                    612       0.07%
+ 4     collocate ortho    CPU                                 185344      24.03%
+ 4     integrate ortho    CPU                                 182448      23.65%
+ 5     collocate ortho    CPU                                 156160      20.25%
+ 5     integrate ortho    CPU                                 153720      19.93%
+ 6     collocate ortho    CPU                                  46336       6.01%
+ 6     integrate ortho    CPU                                  45612       5.91%
+ 0     integrate general  CPU                                   1088       0.14%
+ 0     collocate general  CPU                                    612       0.08%
  -------------------------------------------------------------------------------
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -1860,42 +1846,42 @@
  -------------------------------------------------------------------------------
  ROUTINE                          CALLS           SELF TIME          TOTAL TIME
                                           AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
- library                           4864     0.000     0.000   127.048   132.117
- 2d_local                          2424     0.011     0.013    86.849    91.042
- 2d_l_bw_o_450_450_113              897    22.704    45.480    22.704    45.480
- 2d_l_fw_o_450_450_113              693    21.026    42.178    21.026    42.178
- 1d_local                          2424     0.010     0.012    40.193    41.069
- 1d_l_bw_o_450_50625                897    23.797    24.105    23.797    24.105
- 1d_l_fw_o_450_50625                693    14.717    14.759    14.717    14.759
- 2d_l_fw_o_256_256_64               140     1.807     1.832     1.807     1.832
- 2d_l_bw_o_256_256_64               138     1.413     1.420     1.413     1.420
- 1d_l_bw_o_256_16385                138     0.117     0.469     0.117     0.469
- 1d_l_fw_o_256_16385                140     0.100     0.400     0.100     0.400
- 2d_l_bw_o_150_150_38               138     0.070     0.163     0.070     0.163
- 2d_l_fw_o_150_150_38               140     0.051     0.103     0.051     0.103
- 1d_l_fw_o_150_5625                 140     0.071     0.078     0.071     0.078
- 1d_l_bw_o_150_5625                 138     0.071     0.073     0.071     0.073
- 2d_l_bw_o_90_90_23                 138     0.023     0.046     0.023     0.046
- 2d_l_fw_o_90_90_23                 140     0.013     0.027     0.013     0.027
- 1d_l_fw_o_90_2026                  140     0.004     0.017     0.004     0.017
- 1d_l_bw_o_90_2026                  138     0.003     0.013     0.003     0.013
- register_2d_local                    8     0.000     0.000     0.005     0.006
- register_2d_l_fw_o_450_450_113       1     0.001     0.001     0.001     0.001
- register_2d_l_fw_o_90_90_23          1     0.001     0.001     0.001     0.001
- register_2d_l_fw_o_150_150_38        1     0.000     0.001     0.000     0.001
+ library                           4444     0.000     0.000   717.530   730.353
+ 2d_local                          2214     0.030     0.032   619.063   633.812
+ 2d_l_bw_o_450_450_113              819   237.045   477.059   237.045   477.059
+ 2d_l_fw_o_450_450_113              633    55.900   112.337    55.900   112.337
+ 1d_local                          2214     0.019     0.022    98.280   101.396
+ 1d_l_bw_o_450_50625                819    53.443    56.342    53.443    56.342
+ 1d_l_fw_o_450_50625                633    41.115    41.172    41.115    41.172
+ 2d_l_bw_o_256_256_64               126    13.797    13.965    13.797    13.965
+ 2d_l_fw_o_256_256_64               128     3.323     3.393     3.323     3.393
+ 1d_l_bw_o_256_16385                126     0.405     1.621     0.405     1.621
+ 1d_l_fw_o_256_16385                128     0.354     1.416     0.354     1.416
+ 2d_l_bw_o_150_150_38               126     0.491     1.070     0.491     1.070
+ 1d_l_bw_o_150_5625                 126     0.227     0.240     0.227     0.240
+ 1d_l_fw_o_150_5625                 128     0.230     0.238     0.230     0.238
+ 2d_l_fw_o_150_150_38               128     0.107     0.215     0.107     0.215
+ register_2d_local                    8     0.000     0.000     0.186     0.192
+ register_2d_l_fw_o_450_450_113       1     0.090     0.185     0.090     0.185
+ 2d_l_bw_o_90_90_23                 126     0.033     0.065     0.033     0.065
+ 2d_l_fw_o_90_90_23                 128     0.023     0.048     0.023     0.048
+ 1d_l_fw_o_90_2026                  128     0.005     0.021     0.005     0.021
+ 1d_l_bw_o_90_2026                  126     0.005     0.019     0.005     0.019
+ register_2d_l_fw_o_90_90_23          1     0.001     0.002     0.001     0.002
+ register_2d_l_fw_o_150_150_38        1     0.001     0.001     0.001     0.001
  register_1d_local                    8     0.000     0.000     0.001     0.001
- register_2d_l_bw_o_450_450_113       1     0.000     0.001     0.000     0.001
+ register_2d_l_bw_o_450_450_113       1     0.001     0.001     0.001     0.001
+ register_2d_l_fw_o_256_256_64        1     0.001     0.001     0.001     0.001
  register_2d_l_bw_o_90_90_23          1     0.000     0.001     0.000     0.001
- register_2d_l_fw_o_256_256_64        1     0.000     0.001     0.000     0.001
- register_2d_l_bw_o_150_150_38        1     0.000     0.000     0.000     0.000
+ register_2d_l_bw_o_150_150_38        1     0.000     0.001     0.000     0.001
  register_2d_l_bw_o_256_256_64        1     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_450_50625         1     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_450_50625         1     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_90_2026           1     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_90_2026           1     0.000     0.000     0.000     0.000
- register_1d_l_fw_o_256_16385         1     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_150_5625          1     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_150_5625          1     0.000     0.000     0.000     0.000
+ register_1d_l_fw_o_256_16385         1     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_256_16385         1     0.000     0.000     0.000     0.000
  -------------------------------------------------------------------------------
 
@@ -1908,7 +1894,7 @@
  Host                                                  6         364         364
  -------------------------------------------------------------------------------
 
- MEMORY| Estimated peak process memory [MiB]                               21726
+ MEMORY| Estimated peak process memory [MiB]                               21635
 
  -------------------------------------------------------------------------------
  ----                             MULTIGRID INFO                            ----
@@ -1927,16 +1913,16 @@
 
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Group                9
- MP_Bcast              269                 214050.
- MP_Allreduce         6721                  18645.
- MP_Sync               146
- MP_Alltoall          2883              419182998.
- MP_SendRecv           978                3806061.
- MP_ISendRecv          828                4165200.
- MP_Wait              5323
+ MP_Bcast              263                 218933.
+ MP_Allreduce         6581                  19041.
+ MP_Sync               134
+ MP_Alltoall          2637              418520931.
+ MP_SendRecv           894                3806481.
+ MP_ISendRecv          756                4165200.
+ MP_Wait              4867
  MP_comm_split           6
- MP_ISend             3383               28989449.
- MP_IRecv             3383               28989495.
+ MP_ISend             3095               28983768.
+ MP_IRecv             3095               28983818.
  MP_Recv                 8                  40300.
  -------------------------------------------------------------------------------
 
@@ -2072,51 +2058,49 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.026    0.027  620.149  620.149
- qs_energies                          1  2.0    0.000    0.000  618.694  618.694
- scf_env_do_scf                       1  3.0    0.000    0.000  614.486  614.487
- scf_env_do_scf_inner_loop           69  4.0    0.004    0.010  614.486  614.487
- qs_ks_update_qs_env                 69  5.0    0.001    0.001  443.101  443.104
- rebuild_ks_matrix                   69  6.0    0.000    0.000  443.086  443.087
- qs_ks_build_kohn_sham_matrix        69  7.0    0.013    0.014  443.086  443.087
- qs_vxc_create                       69  8.0    0.001    0.001  354.983  355.024
- xc_vxc_pw_create                    69  9.0    9.431    9.499  354.982  355.023
- fft_wrap_pw1pw2                   2424  9.8    0.042    0.046  326.071  340.743
- fft_wrap_pw1pw2_300               1590 11.0    9.939   10.045  313.277  327.905
- fft3d_ps                          2424 11.8  172.817  177.925  258.252  273.172
- xc_rho_set_and_dset_create          69 10.0   20.127   20.215  204.470  219.116
- xc_pw_divergence                   138 10.0   10.888   10.893  135.065  150.020
- xc_functional_eval                 138 11.0    0.002    0.002  105.159  119.735
- qs_rho_update_rho_low               70  5.0    0.001    0.001  107.487  107.488
- calculate_rho_elec                 140  6.0    5.661    5.689  107.487  107.487
- xwpbe_lsd_eval                      69 12.0   79.015   91.570   79.015   91.570
- density_rs2pw                      140  7.0    0.007    0.007   74.445   74.522
- mp_alltoall_z22v                  2424 13.8   48.438   67.053   48.438   67.053
- gspace_mixing                       68  5.0    8.880    8.884   61.666   61.666
- yz_to_x                           1113 12.5   11.418   11.463   41.780   60.494
- sum_up_and_integrate                69  8.0    0.002    0.002   52.673   52.674
- integrate_v_rspace                 138  9.0    0.005    0.005   50.962   50.972
- potential_pw2rs                    138 10.0    0.167    0.168   50.484   50.496
- x_to_yz                           1311 13.1   25.548   25.679   43.624   44.999
- pbe_lsd_eval                        69 12.0   26.142   28.163   26.142   28.163
- broyden_mixing                      68  6.0   27.620   27.635   27.649   27.653
- grid_collocate_task_list           140  7.0   27.008   27.063   27.008   27.063
- pw_scatter_p                      1311 12.1   21.891   21.972   21.891   21.972
- pw_gather_p                       1113 11.5   16.860   17.005   16.860   17.005
- qs_ks_ddapc                         69  8.0    0.001    0.001   15.373   15.412
- transfer_pw2rs                     554 11.0    0.007    0.008   14.391   14.398
- hfx_ks_matrix                       69  8.0    0.002    0.002   13.013   13.016
- hfx_ri_rs_gamma_update_ks           69  9.0    0.004    0.004   13.007   13.010
- transfer_rs2pw                     562  8.0    0.009    0.010   12.712   12.797
+ CP2K                                 1  1.0    1.824    1.829 2118.394 2118.396
+ qs_energies                          1  2.0    0.029    0.029 2110.782 2110.782
+ scf_env_do_scf                       1  3.0    0.004    0.004 2089.650 2089.650
+ scf_env_do_scf_inner_loop           63  4.0    2.281    4.807 2089.645 2089.646
+ qs_ks_update_qs_env                 63  5.0    0.008    0.009 1420.010 1420.853
+ rebuild_ks_matrix                   63  6.0    0.010    0.010 1417.302 1417.303
+ qs_ks_build_kohn_sham_matrix        63  7.0    7.747    7.754 1417.292 1417.293
+ fft_wrap_pw1pw2                   2214  9.8    0.103    0.118 1309.066 1339.999
+ fft_wrap_pw1pw2_300               1452 11.0   46.710   48.389 1259.073 1284.996
+ fft3d_ps                          2214 11.8  856.380  867.601 1085.115 1127.559
+ qs_vxc_create                       63  8.0    2.313    2.327 1101.848 1103.832
+ xc_vxc_pw_create                    63  9.0   25.407   25.875 1099.535 1101.505
+ xc_rho_set_and_dset_create          63 10.0   55.274   59.037  627.593  656.066
+ xc_pw_divergence                   126 10.0   28.106   30.718  426.982  455.123
+ qs_rho_update_rho_low               64  5.0    1.074    1.074  428.790  428.793
+ calculate_rho_elec                 128  6.0   11.131   11.224  427.716  427.718
+ density_rs2pw                      128  7.0    0.172    0.212  298.145  300.654
+ gspace_mixing                       62  5.0   21.673   22.351  240.113  240.113
+ xc_functional_eval                 126 11.0    0.956    1.036  175.536  200.826
+ sum_up_and_integrate                63  8.0    0.024    0.027  181.024  181.025
+ integrate_v_rspace                 126  9.0    0.432    0.438  175.646  175.716
+ potential_pw2rs                    126 10.0    0.503    0.535  173.857  173.922
+ mp_alltoall_z22v                  2214 13.8  142.277  173.006  142.277  173.006
+ yz_to_x                           1017 12.5   36.337   37.043  114.053  150.393
+ xwpbe_lsd_eval                      63 12.0  127.819  148.820  127.819  148.820
+ x_to_yz                           1197 13.1   49.853   50.193  114.414  126.347
+ grid_collocate_task_list           128  7.0  114.989  115.718  114.989  115.718
+ broyden_mixing                      62  6.0   88.778   89.679   89.580   90.575
+ pw_scatter_p                      1197 12.1   77.576   79.844   77.576   79.844
+ qs_ks_ddapc                         63  8.0    0.009    0.009   74.209   76.004
+ pw_gather_p                       1017 11.5   47.061   59.169   47.061   59.169
+ transfer_pw2rs                     506 11.0    0.017    0.019   58.739   58.753
+ pbe_lsd_eval                        63 12.0   46.761   51.126   46.761   51.126
+ transfer_rs2pw                     514  8.0    0.015    0.017   50.381   50.911
+ fft_wrap_pw1pw2_100                254 10.5    1.864    1.937   44.014   50.157
+ transfer_pw2rs_300                 128 11.9   14.849   14.962   42.787   43.052
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 0
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-26 17:47:35.841
- ***** ** ***  *** **   PROGRAM RAN ON                                    <node>
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-27 12:58:33.216
+ ***** ** ***  *** **   PROGRAM RAN ON                                  <node>
  **    ****   ******    PROGRAM RAN BY                                  <user>
- ***** **    ** ** **   PROGRAM PROCESS ID                               4086643
+ ***** **    ** ** **   PROGRAM PROCESS ID                               2785301
   **** **  *******  **  PROGRAM STOPPED IN <path>
-                                           /80_broyden_copper_q19/final/m0/CuNH3
-                                           4
