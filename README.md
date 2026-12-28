@@ -1,5 +1,7 @@
 # Density mixing with hybrid functionals in CP2K
 
+The follow-up benchmark with ADMM (auxiliary density matrix method) is in the folder [`with_admm`](with_admm).
+
 Benchmark of the pull request "Mix the density matrix together with the density for hybrid functionals".
 
 Broyden, Pulay and multisecant mixing mix the electron density on the grid. Hartree-Fock exchange is computed from the density matrix, which the current CP2K master does not mix. With the pull request, both are mixed with the same coefficients.
