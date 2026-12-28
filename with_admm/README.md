@@ -86,7 +86,7 @@ Ni gets worse with the pull request. Ni has several SCF solutions with nearly th
 | [CuCl₄]²⁻ | 57 | 61 | not calculated | -108.417785 | -108.417785 | | 3385 | 3712 | 24.78 | 24.79 |
 | [Cu(NH₃)₄]²⁺ | 58 | 55 | not calculated | -94.728395 | -94.728394 | | 3231 | 2913 | 24.85 | 24.84 |
 
-A run stops when the SCF does not converge in 100 steps, before the total run time and the memory are printed.
+A run stops when the SCF does not converge in 100 steps, before the total run time and the memory are printed. For comparison, the SCF steps of the pull request take 4104 s (azurin), 4150 s (stellacyanin) and 3747 s (multicopper oxidase).
 
 ## Changed reference values of regtests
 
