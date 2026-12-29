@@ -1,0 +1,61 @@
+*************************** Testing started ****************************
+
+----------------------------- Settings ---------------------------------
+MPI ranks:      1
+OpenMP threads: 2
+GPU devices:    0
+Workers:        2
+Timeout [s]:    150
+Work base dir:  <run folder>/99_pr_c2d_regtest/reg_1x2/TEST-2026-12-29_15-06-32
+MPI exec:       mpiexec -n {N} --bind-to none
+Smoke test:     False
+Valgrind:       False
+Keepalive:      False
+Flag slow:      False
+Debug:          False
+Binary dir:     <run folder>/95_rirs_tddft_timings/pull_request/master/runtime_master
+CP2K data dir:  <run folder>/95_rirs_tddft_timings/pull_request/source_master/data
+VERSION:        psmp
+Flags:          omp,libint,fftw3,libxc,libxc_gpu,parallel,scalapack,spglib,openblas,libwignernj
+------------------------------------------------------------------------
+Copying test files ... done
+Launched 1 test directories and 2 worker...
+
+>>> <run folder>/99_pr_c2d_regtest/reg_1x2/TEST-2026-12-29_15-06-32/QS/regtest-kp-hfx-admm
+    H2-screen-debug.inp                                                                              -           OK (   3.55 sec)
+    H2-2D-debug.inp                                                                                  -           OK (   2.48 sec)
+    H2-2D-real.inp:M011                                                                   -1.011285382           OK (   1.28 sec)
+    H2-2D-real.inp:QS_atom_2_force_y                                                     -0.0340910706           OK
+    C-2D.inp:M011                                                                         -10.85596263           OK (   5.29 sec)
+    C-2D.inp:M031                                                                         -165189.1958           OK
+    h2o.inp:M011                                                                          -17.24151993           OK (   2.76 sec)
+    h2o.inp:M031                                                                           1871.997149           OK
+    Li-gapw.inp:M011                                                                      -14.84835888           OK (   2.69 sec)
+    Li-gapw.inp:M031                                                                      -45028.21654           OK
+    Li-gapw-hse.inp:M011                                                                   -14.8448678           OK (   2.24 sec)
+    Li-gapw-hse.inp:M031                                                                  -34444.18154           OK
+    Li-gapw-uks.inp:M011                                                                  -14.99664911           OK (   3.12 sec)
+    Li-gapw-uks.inp:M031                                                                  -76152.84921           OK
+<<< <run folder>/99_pr_c2d_regtest/reg_1x2/TEST-2026-12-29_15-06-32/QS/regtest-kp-hfx-admm (1 of 1) done in 23.41 sec
+------------------------------- Errors ---------------------------------
+
+
+------------------------------- Timings --------------------------------
+Plot: name="timings", title="Timing Distribution", ylabel="time [s]"
+PlotPoint: name="100th_percentile", plot="timings", label="100th %ile", y=5.29, yerr=0.0
+PlotPoint: name="99th_percentile", plot="timings", label="99th %ile", y=5.17, yerr=0.0
+PlotPoint: name="98th_percentile", plot="timings", label="98th %ile", y=5.05, yerr=0.0
+PlotPoint: name="95th_percentile", plot="timings", label="95th %ile", y=4.68, yerr=0.0
+PlotPoint: name="90th_percentile", plot="timings", label="90th %ile", y=4.07, yerr=0.0
+PlotPoint: name="80th_percentile", plot="timings", label="80th %ile", y=3.38, yerr=0.0
+
+------------------------------- Summary --------------------------------
+Number of FAILED  tests 0
+Number of WRONG   tests 0
+Number of CORRECT tests 14
+Total number of   tests 14
+
+Summary: correct: 14 / 14; 0min
+Status: OK
+
+*************************** Testing ended ******************************
