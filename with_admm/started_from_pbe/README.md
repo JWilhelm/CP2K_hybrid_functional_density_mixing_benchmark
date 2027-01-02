@@ -48,6 +48,7 @@ All runs:
 | from_pbe/Co_hcp/alpha_0.1/before_7475 | 500 | no | 1E-05 | -290.718754 |
 | from_pbe/Co_hcp/alpha_0.1/pull_request | 500 | no | 5E-03 | -290.706038 |
 | from_pbe/Co_hcp/alpha_0.4/before_7475 | 500 | no | 4E-06 | -290.718717 |
+| from_pbe/Co_hcp/alpha_0.4/current_master | 500 | no | 2E-05 | -290.718667 |
 | from_pbe/Co_hcp/alpha_0.4/pull_request | 257 | no | 6E-03 | -290.706629 |
 | from_pbe/CrI3_monolayer/alpha_0.1/before_7475 | 100 | yes | 6E-08 | -242.483089 |
 | from_pbe/CrI3_monolayer/alpha_0.1/pull_request | 74 | yes | 9E-08 | -242.483098 |
@@ -74,6 +75,7 @@ All runs:
 | from_pbe/Ni/alpha_0.1/before_7475 | 500 | no | 2E-06 | -169.182319 |
 | from_pbe/Ni/alpha_0.1/pull_request | 500 | no | 7E-04 | -169.180251 |
 | from_pbe/Ni/alpha_0.4/before_7475 | 500 | no | 1E-06 | -169.182318 |
+| from_pbe/Ni/alpha_0.4/current_master | 500 | no | 1E-06 | -169.182318 |
 | from_pbe/Ni/alpha_0.4/pull_request | 500 | no | 7E-04 | -169.180316 |
 | from_pbe/NiF2/alpha_0.1/before_7475 | 67 | yes | 9E-08 | -435.512704 |
 | from_pbe/NiF2/alpha_0.1/current_master | 61 | yes | 3E-08 | -435.512705 |
@@ -83,7 +85,11 @@ All runs:
 | from_pbe/Ni_slab/alpha_0.1/before_7475 | 500 | no | 3E-03 | -845.879296 |
 | from_pbe/Ni_slab/alpha_0.1/pull_request | 500 | no | 4E-03 | -845.850561 |
 | from_pbe/Ni_slab/alpha_0.4/before_7475 | 500 | no | 5E-03 | -845.860239 |
+| from_pbe/Ni_slab/alpha_0.4/current_master | 500 | no | 2E-04 | -845.879145 |
 | from_pbe/Ni_slab/alpha_0.4/pull_request | 500 | no | 3E-02 | -845.847179 |
+| given_d_orbital/Co_hcp/alpha_0.4/current_master | 600 | no | 2E-04 | -290.718640 |
+| given_d_orbital/Co_hcp/alpha_0.4/pull_request | 600 | no | 1E-03 | -290.707146 |
+| given_d_orbital/Co_hcp/alpha_0.4_NBUFFER_4/pull_request | 600 | no | 2E-03 | -290.707062 |
 | given_d_orbital/Ni/alpha_0.1/before_7475 | 73 | yes | 4E-08 | -169.184050 |
 | given_d_orbital/Ni/alpha_0.1/pull_request | 32 | yes | 6E-08 | -169.184050 |
 | given_d_orbital/Ni/alpha_0.4/current_master | 86 | yes | 8E-08 | -169.184050 |
@@ -93,4 +99,5 @@ All runs:
 | given_d_orbital/Ni_slab/alpha_0.1/pull_request | 368 | yes | 9E-08 | -845.879352 |
 | given_d_orbital/Ni_slab/alpha_0.4/current_master | 600 | no | 3E-04 | -845.874147 |
 | given_d_orbital/Ni_slab/alpha_0.4/pull_request | 198 | yes | 8E-08 | -845.879352 |
+| given_d_orbital/Ni_slab/alpha_0.4_NBUFFER_4/pull_request | 600 | no | 7E-05 | -845.879351 |
 | given_d_orbital/Ni_slab/lowest_state_extra_mixing_steps | 293 | yes | 8E-08 | -845.887684 |
