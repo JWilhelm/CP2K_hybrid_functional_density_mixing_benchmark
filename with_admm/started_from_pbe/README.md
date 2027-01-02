@@ -9,7 +9,7 @@ Calculations for the pull request cp2k/cp2k#7522. HSE06 with ADMM (`ADMM_PURIFIC
 Folders:
 
 - `from_pbe`: started from PBE (`start_pbe`), `NBUFFER 4` (default), at most 500 SCF steps.
-- `given_d_orbital`: started from a PBE+U calculation (`start_pbe_u`) in which the empty minority-spin d orbital is given with `ENFORCE_OCCUPATION` (Ni: z², Ni slab: xy), `NBUFFER 20`, at most 600 SCF steps.
+- `given_d_orbital`: started from a PBE+U calculation (`start_pbe_u`) in which the empty minority-spin d orbital is given with `ENFORCE_OCCUPATION` (Ni: z², Ni slab: xy, hcp Co: xz and yz), `NBUFFER 20`, at most 600 SCF steps.
 - `ZnO_OH_issue_6473`: started from PBE (`start_pbe`). The run with the current CP2K master is shown up to SCF step 109, where it was not converged.
 - `alpha_0.4_NBUFFER_4`: fcc Ni from the given d orbital also converges with the default `NBUFFER 4`.
 - `histories.txt`: SCF step, convergence and energy of the runs in the figures; `scf_convergence_plot.py` draws the figures from it.
@@ -23,7 +23,9 @@ Versions of CP2K:
 
 What to know:
 
-- Ni, hcp Co and the Ni slab do not converge from PBE with any version. Compared with CP2K before #7475, with the pull request the energy stays higher (Ni 0.05 eV, hcp Co 0.33 to 0.35 eV per cell) and the remaining error is larger.
+- Ni, hcp Co and the Ni slab do not converge from PBE with any version. Compared with the current CP2K master, with the pull request the energy stays higher (Ni 0.05 eV, hcp Co 0.33 to 0.35 eV per cell) and the remaining error is larger.
+- hcp Co does not converge from the given d orbitals either: after 600 steps, the energy with the pull request is 0.31 eV per cell higher than with the current CP2K master.
+- The Ni slab needs `NBUFFER 20`; with the default `NBUFFER 4` it does not converge in 600 steps from the given d orbital.
 - The run of hcp Co with the pull request and `ALPHA 0.4` was ended after 257 steps, when it no longer improved.
 - The PBE calculation of the Ni slab had reached 6E-7 after 500 steps, not the 1E-7 that was asked for. All other PBE calculations are converged.
 - The energies of the unconverged Ni slab still change by up to several eV between SCF steps and must not be compared.
